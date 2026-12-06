@@ -12,7 +12,7 @@ yavaş yapılır; 429 gelirse zorlanmaz, o kaynak atlanır.
 """
 import json, os, subprocess, sys, time, urllib.parse
 
-UA = f"TurkceShortsBot/1.0 ({os.environ.get('CONTACT_URL', 'contact-url-missing')}) curl"
+UA = f"TurkceShortsBot/1.0 ({os.environ.get('CONTACT_URL', 'https://github.com/sametbek4/Youtube-short')}) curl"
 
 def curl_json(url):
     for a in range(3):
