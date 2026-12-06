@@ -1,0 +1,19 @@
+{
+  "id": "05_liftoff_pov",
+  "src": "src/n_liftoff_orion.mp4",
+  "start": 12.0, "end": 53.5,
+  "layout": "full", "pre": "transpose=1",
+  "hook": "AY ROKETİNİN ÜSTÜNDEKİ\nKAMERADAN KALKIŞ",
+  "credit": "Orion kamerası · Artemis II · NASA · 2026 · Kamu malı",
+  "handle": "@KanalAdı",
+  "orig_vol": 0,
+  "music": {"style": "hype", "drop_at": 14.0, "seed": 11},
+  "tr": [
+    [1.0, 7.5, "Kalkışa saniyeler var..."],
+    [8.0, 13.6, "4 ana motor ateşlendi"],
+    [14.0, 19.0, "KATI YAKITLI ROKETLER ATEŞLENDİ: KALKIŞ!"],
+    [19.5, 27.0, "Yaklaşık 4.000 ton itki"],
+    [27.5, 34.5, "İçeride 4 astronot: Ay'a doğru yola çıkıyorlar"],
+    [35.0, 41.3, "1972'den beri Ay'a giden ilk insanlar"]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "01_ask_not",
+  "src": "src/src2.ogv", "transcript": "src/src2.json",
+  "start": 833.2, "end": 864.2,
+  "hook": "TARİHİN EN ÜNLÜ\n30 SANİYESİ",
+  "credit": "J. F. Kennedy · Yemin konuşması · 20 Ocak 1961 · Kamu malı",
+  "handle": "@KanalAdı",
+  "word_time_fix": {"844.26": 851.45},
+  "tr": [
+    [833.6, 836.0, "Ve böylece, sevgili Amerikalılar..."],
+    [836.8, 841.3, "Ülkenizin sizin için ne yapabileceğini sormayın;"],
+    [841.3, 844.5, "siz ülkeniz için ne yapabilirsiniz, onu sorun."],
+    [844.6, 851.3, "(alkışlar)"],
+    [851.4, 854.1, "Dünyanın dört bir yanındaki yurttaşlarım,"],
+    [854.8, 858.9, "Amerika'nın sizin için ne yapacağını sormayın;"],
+    [859.4, 864.0, "insanlığın özgürlüğü için birlikte ne yapabiliriz, onu sorun."]
+  ]
+}

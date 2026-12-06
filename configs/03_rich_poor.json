@@ -1,0 +1,16 @@
+{
+  "id": "03_rich_poor",
+  "src": "src/src2.ogv", "transcript": "src/src2.json",
+  "start": 340.9, "end": 366.9,
+  "hook": "65 YIL ÖNCE SÖYLENDİ,\nHÂLÂ GEÇERLİ",
+  "credit": "J. F. Kennedy · Yemin konuşması · 20 Ocak 1961 · Kamu malı",
+  "handle": "@KanalAdı",
+  "tr": [
+    [341.1, 345.5, "Kendilerine yardım edebilmeleri için elimizden geleni yapacağız."],
+    [346.0, 351.8, "Ne kadar sürerse sürsün. Komünistler de yapıyor diye değil,"],
+    [351.9, 354.4, "oylarını istediğimiz için değil,"],
+    [354.6, 356.8, "doğru olduğu için."],
+    [357.6, 362.7, "Özgür bir toplum yoksul çoğunluğa yardım edemiyorsa,"],
+    [363.5, 366.6, "zengin azınlığı da kurtaramaz."]
+  ]
+}

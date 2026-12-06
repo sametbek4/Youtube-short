@@ -1,0 +1,17 @@
+{
+  "id": "04_moon_step",
+  "src": "src/src3.ogv", "transcript": "src/src3.json",
+  "start": 35.6, "end": 57.0,
+  "hook": "İNSANLIĞIN AY'DAKİ\nİLK ADIMI",
+  "credit": "Apollo 11 · NASA · 21 Temmuz 1969 · Kamu malı",
+  "handle": "@KanalAdı",
+  "fg_y": 470,
+  "override": [{"start": 36.4, "end": 39.6, "text": "I'm going to step off the LM now."}],
+  "replace": {"It's": "That's"},
+  "tr": [
+    [36.3, 40.0, "Şimdi Ay modülünden iniyorum."],
+    [40.3, 47.3, "(Armstrong ayağını Ay yüzeyine koyuyor...)"],
+    [47.5, 51.5, "Bu, bir insan için küçük bir adım;"],
+    [51.5, 56.8, "insanlık için dev bir sıçrama."]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "02_negotiate",
+  "src": "src/src2.ogv", "transcript": "src/src2.json",
+  "start": 538.9, "end": 559.0,
+  "hook": "SOĞUK SAVAŞ'IN ORTASINDA\nSÖYLENEN O CÜMLE",
+  "credit": "J. F. Kennedy · Yemin konuşması · 20 Ocak 1961 · Kamu malı",
+  "handle": "@KanalAdı",
+  "tr": [
+    [539.2, 541.4, "Öyleyse yeniden başlayalım."],
+    [542.0, 547.4, "İki taraf da unutmasın: nezaket zayıflık değildir,"],
+    [547.9, 551.6, "samimiyet ise her zaman kanıt ister."],
+    [551.9, 555.1, "Asla korkudan pazarlık etmeyelim,"],
+    [555.2, 558.9, "ama pazarlık etmekten de asla korkmayalım."]
+  ]
+}

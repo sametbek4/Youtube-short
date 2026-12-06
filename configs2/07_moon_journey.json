@@ -1,0 +1,20 @@
+{
+  "id": "07_moon_journey",
+  "src": "src/n_moments.mp4", "transcript": "src/n_moments.json",
+  "start": 1.6, "end": 58.2,
+  "hook": "İNSANLIK 50 YIL SONRA\nYENİDEN AY'DA",
+  "credit": "Artemis II: Moments Around the Moon · Artemis II · NASA · 2026 · Kamu malı",
+  "handle": "@KanalAdı",
+  "replace": {"Read": "Reid", "Translator": "Translunar", "integrity": "Integrity"},
+  "tr": [
+    [2.0, 5.6, "Reid, Victor, Christina ve Jeremy. Bol şans."],
+    [6.3, 9.3, "Yolunuz açık olsun Artemis II. Haydi!"],
+    [9.5, 26.5, "(1 Nisan 2026: kalkış)"],
+    [26.8, 29.5, "Ayrılma başarılı. Hareket iyi."],
+    [29.8, 31.8, "Houston, Ay'a fırlatma ateşlemesi için onay veriyor."],
+    [31.9, 38.0, "Ekibi Ay'ın etrafına gönderecek ateşleme başladı: 50 yılı aşkın sürede bunu yapan ilk insanlar."],
+    [38.4, 42.7, "Dünya'nın tamamını kutuptan kutba görebiliyorsunuz. Muhteşemdi."],
+    [42.8, 50.0, "30 saniye önce itibarıyla Ay'a, Dünya'daki bize olduğunuzdan daha yakınsınız."],
+    [53.6, 57.9, "Günaydın Integrity, günaydın Ay."]
+  ]
+}

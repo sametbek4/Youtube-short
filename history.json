@@ -1,0 +1,11 @@
+[
+ {"date":"2026-12-06","id":"01_ask_not","src":"Commons: John F. Kennedy Inauguration Speech.ogv","range":[833.2,864.2],"category":"motivasyon"},
+ {"date":"2026-12-06","id":"02_negotiate","src":"Commons: John F. Kennedy Inauguration Speech.ogv","range":[538.9,559.0],"category":"motivasyon"},
+ {"date":"2026-12-06","id":"03_rich_poor","src":"Commons: John F. Kennedy Inauguration Speech.ogv","range":[340.9,366.9],"category":"motivasyon"},
+ {"date":"2026-12-06","id":"04_moon_step","src":"Commons: Apollo 11 Landing - first steps on the moon.ogv","range":[35.6,57.0],"category":"onemli-an"},
+ {"date":"2026-12-06","id":"05_liftoff_pov","src":"NASA: art002m1200912222_Liftoff_1","range":[12.0,53.5],"category":"uzay"},
+ {"date":"2026-12-06","id":"06_splashdown","src":"NASA: GP011149","range":[0,573],"category":"uzay"},
+ {"date":"2026-12-06","id":"07_moon_journey","src":"NASA: jsc2026m000089","range":[1.6,58.2],"category":"onemli-an"},
+ {"date":"2026-12-06","id":"08_moon_meaning","src":"NASA: jsc2026m000054","range":[9.3,34.0],"category":"motivasyon"},
+ {"date":"2026-12-06","id":"09_launch_wide","src":"NASA: KSC-20260401-MH-CSH01-0002 Banana Creek","range":[13.5,42.5],"category":"uzay"}
+]

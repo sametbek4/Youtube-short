@@ -1,0 +1,16 @@
+{
+  "id": "08_moon_meaning",
+  "src": "src/n_crew_moon.mp4", "transcript": "src/n_crew_moon.json",
+  "start": 9.3, "end": 34.0,
+  "hook": "AY'A GİDEN ASTRONOT\nAY'I BÖYLE ANLATTI",
+  "credit": "Artemis II Crew Talks about the Moon · Artemis II · NASA · 2026 · Kamu malı",
+  "handle": "@KanalAdı",
+  "tr": [
+    [9.4, 14.6, "Küçükken yatağımda uzanıp Ay'a baktığımı hatırlıyorum."],
+    [14.6, 20.8, "Düşünürdüm: 30 km ötedeki arkadaşlarım da şu an aynı Ay'ı görüyor."],
+    [21.0, 24.4, "Donanmadayken, dünyanın öbür ucundayken Ay'a bakardım"],
+    [24.4, 29.9, "ve düşünürdüm: kardeşim de bulunduğu yerden bu Ay'ı görebiliyor."],
+    [30.0, 31.9, "Bu, Dünya'daki hayatın bir bağı."],
+    [32.1, 33.9, "Hepimiz başımızı kaldırıp o Ay'ı görebiliriz."]
+  ]
+}

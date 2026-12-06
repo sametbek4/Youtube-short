@@ -1,0 +1,16 @@
+{
+  "id": "06_splashdown",
+  "src": "src/n_splash.mp4",
+  "cuts": [[0, 6.5], [298, 304], [545, 556], [562, 573]],
+  "hook": "AY'DAN DÖNÜŞ:\nKAPSÜLÜN İÇİNDEN",
+  "credit": "Orion kamerası · Artemis II · NASA · 2026 · Kamu malı",
+  "handle": "@KanalAdı",
+  "orig_vol": 0.35,
+  "music": {"style": "epic", "drop_at": 12.5, "vol": 0.9, "seed": 5},
+  "tr": [
+    [0.2, 6.3, "Atmosfere giriş: saatte yaklaşık 40.000 km"],
+    [6.6, 12.4, "Isı kalkanı ~2.700°C'ye dayanıyor"],
+    [12.6, 23.3, "Paraşütler açılıyor..."],
+    [23.6, 34.3, "Pasifik Okyanusu'na iniş: 10 günlük yolculuğun sonu"]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "09_launch_wide",
+  "src": "src/n_banana.mp4",
+  "start": 13.5, "end": 42.5,
+  "fg_crop": "iw*0.55:ih*0.8:iw*0.05:ih*0.12", "fg_y": 480,
+  "hook": "DÜNYANIN EN GÜÇLÜ\nROKETLERİNDEN BİRİ",
+  "credit": "Banana Creek · Artemis II · NASA · 2026 · Kamu malı",
+  "handle": "@KanalAdı",
+  "orig_vol": 0.8,
+  "music": {"style": "epic", "drop_at": 5.0, "vol": 0.7, "seed": 21},
+  "tr": [
+    [0.5, 4.8, "Space Launch System (SLS) · 98 metre"],
+    [5.0, 11.0, "ATEŞLEME!"],
+    [11.2, 18.5, "Ses dalgası birkaç kilometre öteden hissediliyor"],
+    [18.8, 28.6, "Hedef: Ay'ın etrafında 10 günlük yolculuk"]
+  ]
+}
