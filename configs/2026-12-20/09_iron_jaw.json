@@ -1,0 +1,46 @@
+{
+ "id": "09_iron_jaw",
+ "src": "src/l_toto.mp4",
+ "cuts": [
+  [
+   134,
+   148
+  ],
+  [
+   252,
+   282
+  ]
+ ],
+ "hook": "MASAYI DİŞLERİYLE\nKALDIRAN ADAM",
+ "credit": "Toto Brothers · 1919 · Library of Congress · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 14.0,
+  "seed": 23
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Sırtüstü yatıp sandalyeleri havada tutuyor..."
+  ],
+  [
+   14.1,
+   21.8,
+   "Şimdi daha zoru: masa + sandalye"
+  ],
+  [
+   22.0,
+   31.8,
+   "Hepsini DİŞLERİYLE kaldırıyor!"
+  ],
+  [
+   32.0,
+   43.8,
+   "Elleri serbest: iki sandalye daha!"
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "08_rs25_test",
+ "src": "src/n_rs25.mp4",
+ "cuts": [
+  [
+   9,
+   32
+  ],
+  [
+   500,
+   518
+  ]
+ ],
+ "hook": "AY ROKETİNİN\nMOTOR TESTİ",
+ "credit": "RS-25 testi · NASA Stennis · 12 Kasım 2025 · Kamu malı",
+ "orig_vol": 0.5,
+ "music": {
+  "style": "hype",
+  "drop_at": 2.6,
+  "vol": 0.35,
+  "seed": 11
+ },
+ "tr": [
+  [
+   0.2,
+   2.4,
+   "Ateşleme..."
+  ],
+  [
+   2.6,
+   10.0,
+   "RS-25: SLS Ay roketinin 4 ana motorundan biri"
+  ],
+  [
+   10.2,
+   16.4,
+   "Yakıt: sıvı hidrojen + sıvı oksijen"
+  ],
+  [
+   16.6,
+   22.8,
+   "Tek motor: yaklaşık 190 ton itki"
+  ],
+  [
+   23.1,
+   32.3,
+   "Beyaz bulutun çoğu su buharı"
+  ],
+  [
+   32.5,
+   40.8,
+   "...ve motor kapatıldı."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "06_earthrise_moment",
+ "src": "src/n_anders.mp4",
+ "transcript": "src/n_anders.json",
+ "start": 160.5,
+ "end": 190.2,
+ "hook": "DÜNYA DOĞARKEN:\nTARİHİ FOTOĞRAF",
+ "credit": "Bill Anders & Apollo 8 kabin kaydı (1968) · NASA · Kamu malı",
+ "replace": {
+  "dude": "it"
+ },
+ "music": {
+  "style": "ambient",
+  "vol": 0.25,
+  "seed": 9
+ },
+ "tr": [
+  [
+   160.6,
+   164.0,
+   "Frank Borman kapsülü çevirirken..."
+  ],
+  [
+   164.2,
+   169.7,
+   "gözümün ucuyla bir renk gördüm; şok ediciydi."
+  ],
+  [
+   169.8,
+   175.0,
+   "\"Aman Tanrım, şuraya bakın! Dünya doğuyor! Ne güzel!\""
+  ],
+  [
+   175.4,
+   179.5,
+   "\"Renkli film var mı, Jim? Bir rulo renkli ver!\""
+  ],
+  [
+   179.6,
+   185.6,
+   "Renkli film kasetini kaptım,"
+  ],
+  [
+   186.6,
+   190.0,
+   "uzun lensi taktım ve çekmeye başladım."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

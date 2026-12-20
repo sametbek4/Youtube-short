@@ -1,0 +1,38 @@
+{
+ "id": "03_wash_day",
+ "src": "src/l_washday.mp4",
+ "start": 416.0,
+ "end": 460.0,
+ "hook": "ÇAMAŞIR GÜNÜ\nFENA KARIŞTI",
+ "credit": "Mabel and Fatty's Wash Day · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 21.5,
+  "seed": 8
+ },
+ "tr": [
+  [
+   416.3,
+   425.8,
+   "Çamaşır günü: komşular yardımlaşıyor..."
+  ],
+  [
+   426.0,
+   436.8,
+   "...ama biri durumu hiç beğenmedi"
+  ],
+  [
+   437.2,
+   449.5,
+   "Ve kavga başlıyor!"
+  ],
+  [
+   450.0,
+   459.6,
+   "Şimdi herkes birbirine girdi!"
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

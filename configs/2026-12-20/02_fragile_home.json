@@ -1,0 +1,64 @@
+{
+ "id": "02_fragile_home",
+ "src": "src/n_anders.mp4",
+ "transcript": "src/n_anders.json",
+ "start": 50.0,
+ "end": 95.0,
+ "hook": "AY'A GİDEN ADAM\nDÜNYA'YI BÖYLE GÖRDÜ",
+ "credit": "Bill Anders (Apollo 8) · NASA röportajı · 2023 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 17.0,
+  "vol": 0.18,
+  "seed": 21
+ },
+ "tr": [
+  [
+   50.1,
+   55.6,
+   "Noel zamanıydı..."
+  ],
+  [
+   55.7,
+   59.3,
+   "Dünya kırılgan bir yılbaşı süsü gibiydi."
+  ],
+  [
+   60.4,
+   66.1,
+   "Keşke ona da öyle özen gösterseydik, diye düşündüm."
+  ],
+  [
+   67.1,
+   71.8,
+   "Sonra o ünlü 'Earthrise' fotoğrafını çektim;"
+  ],
+  [
+   72.0,
+   76.0,
+   "Dünya Günü'nün doğuşuna bir bakıma o yol açtı."
+  ],
+  [
+   76.5,
+   82.9,
+   "Birbirimize füzeler, roketler fırlatıyoruz..."
+  ],
+  [
+   82.9,
+   86.3,
+   "'yuva' dediğimiz bu minicik yerde."
+  ],
+  [
+   86.4,
+   90.5,
+   "Evrende biz insanların tek yuvası burası."
+  ],
+  [
+   92.0,
+   94.8,
+   "Ona biraz daha iyi davranmamamız çok yazık."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

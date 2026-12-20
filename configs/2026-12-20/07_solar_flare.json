@@ -1,0 +1,54 @@
+{
+ "id": "07_solar_flare",
+ "src": "src/n_flare.mp4",
+ "cuts": [
+  [
+   5.9,
+   13.9
+  ],
+  [
+   19.9,
+   33.9
+  ],
+  [
+   39.8,
+   46.0
+  ],
+  [
+   48.5,
+   56.5
+  ]
+ ],
+ "hook": "GÜNEŞ'TE\nPATLAMA ANI",
+ "credit": "SDO uydusu · NASA Goddard · 2016 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.0,
+  "seed": 17
+ },
+ "tr": [
+  [
+   0.3,
+   7.8,
+   "NASA'nın SDO uydusu Güneş'i izliyor"
+  ],
+  [
+   8.1,
+   21.8,
+   "17 Nisan 2016: M6.7 sınıfı bir güneş patlaması"
+  ],
+  [
+   22.1,
+   28.0,
+   "Her renk farklı bir dalga boyunda çekim"
+  ],
+  [
+   28.3,
+   35.9,
+   "Güneş'in çapı Dünya'nınkinin 109 katı"
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

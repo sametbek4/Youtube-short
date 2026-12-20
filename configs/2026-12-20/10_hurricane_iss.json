@@ -1,0 +1,37 @@
+{
+ "id": "10_hurricane_iss",
+ "src": "src/n_erin.mp4",
+ "start": 125.0,
+ "end": 160.0,
+ "hook": "UZAYDAN BAKINCA\nBİR KASIRGA",
+ "credit": "Erin Kasırgası · Uzay İstasyonu kamerası · NASA · 2025 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 4
+ },
+ "tr": [
+  [
+   125.3,
+   133.0,
+   "Bu dev bulut girdabı bir kasırga: Erin"
+  ],
+  [
+   133.2,
+   141.8,
+   "Uzay İstasyonu'ndan, ~400 km yükseklikten"
+  ],
+  [
+   142.0,
+   150.8,
+   "İstasyon saatte ~28.000 km hızla ilerliyor"
+  ],
+  [
+   151.0,
+   159.6,
+   "Atlantik Okyanusu, 19 Ağustos 2025"
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

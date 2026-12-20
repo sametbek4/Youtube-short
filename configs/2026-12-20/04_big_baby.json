@@ -1,0 +1,38 @@
+{
+ "id": "04_big_baby",
+ "src": "src/l_baby.mp4",
+ "start": 544.0,
+ "end": 584.0,
+ "hook": "BU BEBEKTE\nBİR TUHAFLIK VAR",
+ "credit": "Bouncing Baby · Vim Comedy · 1916 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.0,
+  "seed": 14
+ },
+ "tr": [
+  [
+   544.3,
+   552.8,
+   "Gece yarısı biri kasayı açmaya çalışıyor..."
+  ],
+  [
+   553.0,
+   564.8,
+   "...ve 'bebek' ona yardım ediyor?!"
+  ],
+  [
+   565.0,
+   571.8,
+   "Bir anda yere yuvarlanıyorlar"
+  ],
+  [
+   572.0,
+   583.6,
+   "Gürültü evdekileri uyandırdı..."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

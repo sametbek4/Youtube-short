@@ -1,0 +1,54 @@
+{
+ "id": "01_launch_team",
+ "src": "src/n_cbt.mp4",
+ "transcript": "src/n_cbt.json",
+ "start": 34.6,
+ "end": 75.8,
+ "hook": "YILLARIN EMEĞİ\nTEK BİR GECE",
+ "credit": "C. Blackwell-Thompson · Artemis II · NASA · 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 25.3,
+  "vol": 0.2,
+  "seed": 3
+ },
+ "tr": [
+  [
+   35.1,
+   40.4,
+   "Bu ekip bu an için yıllarca hazırlandı."
+  ],
+  [
+   42.5,
+   44.3,
+   "50'den fazla simülasyon,"
+  ],
+  [
+   45.1,
+   51.0,
+   "tatilde çalışılan günler, kaçırılan aile etkinlikleri,"
+  ],
+  [
+   52.3,
+   57.9,
+   "hafta sonları... Ama pes etmediniz."
+  ],
+  [
+   59.9,
+   61.8,
+   "Ve bu gece... buna değdi!"
+  ],
+  [
+   62.4,
+   66.5,
+   "Tarihin yazılmasına siz katkı verdiniz."
+  ],
+  [
+   68.9,
+   75.4,
+   "Mürettebatımız Ay'a gidiyor. Bunu siz mümkün kıldınız."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,71 @@
+{
+ "id": "05_apollo11_liftoff",
+ "src": "src/n_a11_cut.mp4",
+ "transcript": "src/n_a11_cut.json",
+ "start": 76.0,
+ "end": 112.2,
+ "fg_crop": "952:712:168:8",
+ "hook": "16 TEMMUZ 1969:\nAY'A KALKIŞ",
+ "credit": "Apollo 11 · Anlatım: Jack King · NASA · Kamu malı",
+ "replace": {
+  "starts.": "start.",
+  "engine": "engines",
+  "role": "roll",
+  "in": "and"
+ },
+ "music": {
+  "style": "epic",
+  "drop_at": 18.6,
+  "vol": 0.2,
+  "seed": 5
+ },
+ "tr": [
+  [
+   76.2,
+   79.0,
+   "T eksi 15 saniye. Güdüm dahili güçte."
+  ],
+  [
+   79.7,
+   83.6,
+   "12, 11, 10, 9..."
+  ],
+  [
+   83.7,
+   85.8,
+   "Ateşleme dizisi başladı!"
+  ],
+  [
+   86.0,
+   92.5,
+   "6, 5, 4, 3, 2, 1, sıfır."
+  ],
+  [
+   92.7,
+   94.5,
+   "Tüm motorlar çalışıyor."
+  ],
+  [
+   94.6,
+   98.9,
+   "KALKIŞ! Saat başını 32 geçiyor."
+  ],
+  [
+   99.0,
+   103.6,
+   "Apollo 11 havalandı."
+  ],
+  [
+   103.8,
+   107.5,
+   "Kule geçildi."
+  ],
+  [
+   107.6,
+   112.0,
+   "Armstrong dönüş manevrasını bildiriyor."
+  ]
+ ],
+ "batch": "2026-12-20",
+ "handle": "@KanalAdı"
+}
