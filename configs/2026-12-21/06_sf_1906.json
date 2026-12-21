@@ -1,0 +1,46 @@
+{
+ "id": "06_sf_1906",
+ "src": "src/d2_sf.mp4",
+ "cuts": [
+  [
+   124,
+   146
+  ],
+  [
+   168,
+   186
+  ]
+ ],
+ "hook": "1906 DEPREMİ:\nYIKILAN ŞEHİR",
+ "credit": "San Francisco Earthquake and Fire · 1906 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 8.0,
+  "seed": 2
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "San Francisco, 1906: deprem ve yangının ardından"
+  ],
+  [
+   8.0,
+   21.8,
+   "Yıkılmak üzere olan duvarlar yetkililerin emriyle yıkılıyor"
+  ],
+  [
+   22.0,
+   30.8,
+   "Deprem 18 Nisan sabahı saat 05:12'de vurdu"
+  ],
+  [
+   31.0,
+   39.7,
+   "Ardından çıkan yangın şehri 3 gün boyunca yaktı"
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

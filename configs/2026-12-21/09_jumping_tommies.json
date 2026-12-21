@@ -1,0 +1,48 @@
+{
+ "id": "09_jumping_tommies",
+ "src": "src/d2_tommies.mp4",
+ "cuts": [
+  [
+   126,
+   146
+  ],
+  [
+   166,
+   186
+  ]
+ ],
+ "fg_crop": "1080:810:180:230",
+ "pre": "eq=contrast=1.35:brightness=-0.06",
+ "hook": "1918'DEN\nAKROBASİ ŞOVU",
+ "credit": "Three Jumping Tommies · 1918 · Library of Congress · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 4.0,
+  "seed": 44
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Üç akrobat: 'Zıplayan Tommy'ler"
+  ],
+  [
+   10.0,
+   19.8,
+   "Takla üstüne takla!"
+  ],
+  [
+   20.0,
+   29.8,
+   "Sırada sandalye kulesi..."
+  ],
+  [
+   30.0,
+   39.6,
+   "Kulenin tepesinde denge!"
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

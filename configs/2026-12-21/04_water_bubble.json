@@ -1,0 +1,55 @@
+{
+ "id": "04_water_bubble",
+ "src": "src/d2_bubbles.mp4",
+ "transcript": "src/d2_bubbles.json",
+ "start": 0.0,
+ "end": 42.6,
+ "hook": "SIFIR YERÇEKİMİNDE\nSU BALONCUĞU",
+ "credit": "Artemis II · Orion kabini · NASA · 2026 · Kamu malı",
+ "orig_vol": 1.0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.6,
+  "vol": 0.2,
+  "seed": 19
+ },
+ "tr": [
+  [
+   2.0,
+   7.0,
+   "Pipetle nazikçe taşıyabilirsin ama gerek yok."
+  ],
+  [
+   7.0,
+   10.4,
+   "Konuşmaya devam et, Jeremy. Mükemmel!"
+  ],
+  [
+   11.5,
+   13.2,
+   "Ah, baloncuğu patlattın!"
+  ],
+  [
+   17.4,
+   21.0,
+   "Yüzü düz çevirmek... biraz zor."
+  ],
+  [
+   23.1,
+   27.4,
+   "Şimdi baş aşağısın! Çıkarmaya hazır mısın?"
+  ],
+  [
+   28.8,
+   30.0,
+   "Video çekiyorum."
+  ],
+  [
+   38.8,
+   41.6,
+   "Bu çok havalı."
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

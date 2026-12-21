@@ -1,0 +1,48 @@
+{
+ "id": "05_moon_los",
+ "src": "src/d2_los.mp4",
+ "transcript": "src/d2_los.json",
+ "start": 0.0,
+ "end": 43.2,
+ "hook": "AY'IN ARKASINDA:\nSİNYAL KESİLDİ",
+ "credit": "Artemis II Ay geçişi · NASA yayını · Nisan 2026 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "vol": 0.22,
+  "seed": 27
+ },
+ "tr": [
+  [
+   0.0,
+   7.9,
+   "Integrity, burası Houston: Ay geçişindeki 40 dakikalık sinyal kaybına 6 dakika var."
+  ],
+  [
+   8.8,
+   15.5,
+   "Hepimiz adına: en uzak noktamızın ötesine ateşi taşımanıza tanık olmak bir onur. Yolunuz açık olsun."
+  ],
+  [
+   15.9,
+   18.0,
+   "\"Sizi Ay'dan seviyoruz.\""
+  ],
+  [
+   18.2,
+   23.8,
+   "Orion Ay'ın arkasına geçti: sinyal kesildi."
+  ],
+  [
+   23.8,
+   33.2,
+   "Yaklaşık 40 dakika sonra bağlantının dönmesi bekleniyor."
+  ],
+  [
+   33.3,
+   43.1,
+   "50 yılı aşkın sürede ilk kez insanlara tamamen ulaşılamıyor."
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

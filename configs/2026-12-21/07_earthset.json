@@ -1,0 +1,38 @@
+{
+ "id": "07_earthset",
+ "src": "src/d2_earthset.mp4",
+ "start": 50.0,
+ "end": 92.0,
+ "fg_crop": "960:540:760:430",
+ "hook": "DÜNYA, AY'IN\nARKASINDA BATIYOR",
+ "credit": "Artemis I · Orion kamerası · NASA · 21 Kasım 2022 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 6
+ },
+ "tr": [
+  [
+   50.2,
+   58.8,
+   "Orion uzay aracı Ay'ın yakınından geçiyor"
+  ],
+  [
+   59.0,
+   69.8,
+   "Ay yüzeyinin altındaki mavi nokta: Dünya"
+  ],
+  [
+   70.0,
+   82.8,
+   "Yaklaşık 380.000 km uzakta"
+  ],
+  [
+   83.0,
+   91.6,
+   "...ve Dünya, Ay'ın arkasında kayboluyor"
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

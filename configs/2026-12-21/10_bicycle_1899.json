@@ -1,0 +1,38 @@
+{
+ "id": "10_bicycle_1899",
+ "src": "src/d2_bike.mp4",
+ "start": 13.0,
+ "end": 46.2,
+ "hook": "127 YIL ÖNCEKİ\nBİSİKLET USTASI",
+ "credit": "Bicycle Trick Riding, No. 2 · Edison · 1899 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 2.0,
+  "seed": 52
+ },
+ "tr": [
+  [
+   13.2,
+   20.8,
+   "1899: Edison kamerası önünde bisiklet akrobasisi"
+  ],
+  [
+   21.0,
+   29.8,
+   "Geri geri daireler çiziyor..."
+  ],
+  [
+   30.0,
+   38.8,
+   "Ön tekerleği kaldırıp dengede duruyor"
+  ],
+  [
+   39.0,
+   46.0,
+   "Hepsi 127 yıl önce!"
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

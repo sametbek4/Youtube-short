@@ -1,0 +1,54 @@
+{
+ "id": "01_heroes_before_us",
+ "src": "src/n_cbt.mp4",
+ "transcript": "src/n_cbt.json",
+ "start": 106.7,
+ "end": 151.2,
+ "hook": "BİR GÜN SİZE DE\nBÖYLE BAKACAKLAR",
+ "credit": "C. Blackwell-Thompson · Artemis II · NASA · 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 21.5,
+  "vol": 0.2,
+  "seed": 31
+ },
+ "tr": [
+  [
+   106.8,
+   112.8,
+   "22 yaşındayken mekik fırlatma ekibine girmek istiyordum."
+  ],
+  [
+   115.5,
+   119.4,
+   "Bizden önce gelen kahramanları izledim,"
+  ],
+  [
+   119.9,
+   126.0,
+   "hayranlıkla: zorlukların üstesinden gelen o insanları."
+  ],
+  [
+   128.2,
+   134.6,
+   "Bu gece insanlar size de öyle bakıyor."
+  ],
+  [
+   135.8,
+   141.5,
+   "Bu dönüm noktasını gerçekleştiren sizsiniz."
+  ],
+  [
+   141.5,
+   146.8,
+   "Bir an durun, tadını çıkarın, ekibinizle kutlayın,"
+  ],
+  [
+   149.0,
+   151.0,
+   "çünkü gerçekten harika bir işti."
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}

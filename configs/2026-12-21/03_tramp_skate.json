@@ -1,0 +1,38 @@
+{
+ "id": "03_tramp_skate",
+ "src": "src/d2_skate.mp4",
+ "start": 13.0,
+ "end": 58.0,
+ "hook": "UYUYANA PATEN\nBAĞLARSAN...",
+ "credit": "The Tramp's Unexpected Skate · Edison · 1901 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 27.5,
+  "seed": 41
+ },
+ "tr": [
+  [
+   13.2,
+   16.8,
+   "Parkta uyuyan bir serseri..."
+  ],
+  [
+   17.0,
+   26.8,
+   "İki yaramaz çocuk patenlerini çıkarıyor"
+  ],
+  [
+   27.0,
+   39.8,
+   "...ve uyuyan adamın ayaklarına bağlıyor"
+  ],
+  [
+   40.0,
+   57.6,
+   "Uyanınca olanlar oldu!"
+  ]
+ ],
+ "batch": "2026-12-21",
+ "handle": "@KanalAdı"
+}
