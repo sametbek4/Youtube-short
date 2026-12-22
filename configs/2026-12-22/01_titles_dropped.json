@@ -1,0 +1,49 @@
+{
+ "id": "01_titles_dropped",
+ "src": "src/d3_apollo13.mp4",
+ "transcript": "src/d3_apollo13.json",
+ "start": 1516.9,
+ "end": 1562.0,
+ "hook": "SORUN ÇIKTIĞINDA\nUNVANLAR SİLİNİR",
+ "credit": "Apollo 13 uçuş kontrolü gazileri · NASA · 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 6.8,
+  "vol": 0.18,
+  "seed": 71
+ },
+ "tr": [
+  [
+   1517.0,
+   1523.6,
+   "Kurtarma ekipleri hangi okyanusa? Bütün dünya seferber oldu:"
+  ],
+  [
+   1523.7,
+   1531.3,
+   "tek bir iş için: mürettebatı eve getirmek. Ekip harika iş çıkardı."
+  ],
+  [
+   1531.5,
+   1539.0,
+   "O dönemin uzay merkezi hakkında şunu söyleyebilirim:"
+  ],
+  [
+   1539.1,
+   1547.4,
+   "bir sorun çıktığında NASA çok verimli ve düzenli hale gelir."
+  ],
+  [
+   1547.5,
+   1552.2,
+   "Unvanlar bir kenara bırakılır, herkesin fikri dinlenir."
+  ],
+  [
+   1552.3,
+   1561.9,
+   "Mekik, Apollo, uzay istasyonu... Merkezin tüm imkânları hep elimin altındaydı."
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

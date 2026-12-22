@@ -1,0 +1,38 @@
+{
+ "id": "09_slack_wire",
+ "src": "src/d3_caicedo_slow.mp4",
+ "start": 0.0,
+ "end": 28.8,
+ "hook": "132 YIL ÖNCE\nTELDE AKROBASİ",
+ "credit": "Caicedo (with pole) · Edison · 1894 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 69
+ },
+ "tr": [
+  [
+   0.2,
+   7.0,
+   "1894, Edison stüdyosu"
+  ],
+  [
+   7.2,
+   14.6,
+   "Katalogdaki adı: 'Gevşek telin kralı'"
+  ],
+  [
+   14.8,
+   21.8,
+   "Elinde sırıkla telin üstünde sıçrıyor"
+  ],
+  [
+   22.0,
+   28.4,
+   "(Görüntü yavaşlatıldı)"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

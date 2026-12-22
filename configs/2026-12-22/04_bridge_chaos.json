@@ -1,0 +1,38 @@
+{
+ "id": "04_bridge_chaos",
+ "src": "src/d3_hatchet.mp4",
+ "start": 228.0,
+ "end": 272.0,
+ "hook": "YANLIŞ ANLAŞILMA\nKÖPRÜDE BİTTİ",
+ "credit": "Ambrose's Little Hatchet · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 6.0,
+  "seed": 63
+ },
+ "tr": [
+  [
+   228.2,
+   235.8,
+   "Terzinin mankeni 'cinayet' sanıldı..."
+  ],
+  [
+   236.0,
+   247.8,
+   "Köprüde kovalamaca: biri suya uçtu!"
+  ],
+  [
+   248.0,
+   257.8,
+   "Kurtarma operasyonu başlıyor..."
+  ],
+  [
+   258.0,
+   271.6,
+   "...ama sonunda herkes ıslanıyor!"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

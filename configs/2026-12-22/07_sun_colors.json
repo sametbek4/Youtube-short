@@ -1,0 +1,50 @@
+{
+ "id": "07_sun_colors",
+ "src": "src/d3_firework.mp4",
+ "cuts": [
+  [
+   6,
+   12
+  ],
+  [
+   13,
+   19
+  ],
+  [
+   21,
+   40
+  ]
+ ],
+ "hook": "GÜNEŞ'İ HİÇ\nBÖYLE GÖRMEDİNİZ",
+ "credit": "SDO uydusu · NASA Goddard · 2014 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 6.0,
+  "seed": 67
+ },
+ "tr": [
+  [
+   0.2,
+   5.8,
+   "NASA'nın SDO uydusu Güneş'i farklı ışıklarda görüyor"
+  ],
+  [
+   6.0,
+   11.8,
+   "Bir güneş patlaması, üç dalga boyunda"
+  ],
+  [
+   12.0,
+   22.8,
+   "Güneş yüzeyinden kopan dev plazma ilmekleri"
+  ],
+  [
+   23.0,
+   30.7,
+   "Renkler, gözle görülmeyen ışığı gösteriyor"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

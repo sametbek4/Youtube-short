@@ -1,0 +1,54 @@
+{
+ "id": "05_artemis2_liftoff",
+ "src": "src/d3_a2launch.mp4",
+ "cuts": [
+  [
+   17,
+   25
+  ],
+  [
+   38,
+   46
+  ],
+  [
+   53,
+   68
+  ],
+  [
+   72,
+   82
+  ]
+ ],
+ "hook": "54 YIL SONRA\nYENİDEN AY'A",
+ "credit": "Artemis II · NASA · 1 Nisan 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 18.0,
+  "seed": 65
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "1 Nisan 2026: Artemis II mürettebatı yola çıkıyor"
+  ],
+  [
+   8.0,
+   15.8,
+   "Orion kapsülüne biniş"
+  ],
+  [
+   16.0,
+   30.8,
+   "SLS roketi ateşleniyor: KALKIŞ!"
+  ],
+  [
+   31.0,
+   40.7,
+   "1972'den beri Ay'a giden ilk insanlar"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

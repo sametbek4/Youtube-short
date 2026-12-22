@@ -1,0 +1,38 @@
+{
+ "id": "10_chair_balance",
+ "src": "src/d3_toto.mp4",
+ "start": 64.0,
+ "end": 104.0,
+ "hook": "İKİ SANDALYE\nARASINDA DENGE",
+ "credit": "Toto Brothers · 1919 · Library of Congress · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 2.0,
+  "seed": 70
+ },
+ "tr": [
+  [
+   64.2,
+   73.8,
+   "İki sandalyenin arasında dimdik duruyor..."
+  ],
+  [
+   74.0,
+   83.8,
+   "Vücudu tahta gibi: hiç kıpırdamıyor"
+  ],
+  [
+   84.0,
+   93.8,
+   "Üstüne bir de partneri çıkıyor!"
+  ],
+  [
+   94.0,
+   103.6,
+   "1919'dan bir vodvil numarası"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

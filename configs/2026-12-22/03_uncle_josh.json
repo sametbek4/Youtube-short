@@ -1,0 +1,46 @@
+{
+ "id": "03_uncle_josh",
+ "src": "src/d3_josh.mp4",
+ "cuts": [
+  [
+   63,
+   80
+  ],
+  [
+   102,
+   128
+  ]
+ ],
+ "hook": "SİNEMAYA İLK KEZ\nGİDEN ADAM",
+ "credit": "Uncle Josh at the Moving Picture Show · Edison · 1902 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.6,
+  "seed": 61
+ },
+ "tr": [
+  [
+   0.2,
+   8.4,
+   "1902: Uncle Josh sinemada film izliyor"
+  ],
+  [
+   8.6,
+   16.8,
+   "Perdede tren geliyor... Josh kaçıyor!"
+  ],
+  [
+   17.0,
+   29.8,
+   "Şimdi perdede bir çift: Josh araya giriyor"
+  ],
+  [
+   30.0,
+   42.8,
+   "...ve perdeyi yerinden söküyor!"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

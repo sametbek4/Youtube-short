@@ -1,0 +1,37 @@
+{
+ "id": "08_orion_earth",
+ "src": "src/d3_burn.mp4",
+ "start": 0.0,
+ "end": 40.0,
+ "hook": "AY YOLUNDAN\nDÜNYA'YA BAKIŞ",
+ "credit": "Orion güneş paneli kamerası · Artemis II · NASA · 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 68
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Artemis II'nin ilk günü: Orion'dan Dünya"
+  ],
+  [
+   10.0,
+   19.8,
+   "Kamera, aracın güneş paneli kanadında"
+  ],
+  [
+   20.0,
+   29.8,
+   "İçeride 4 astronot var"
+  ],
+  [
+   30.0,
+   39.6,
+   "Hedef: Ay'ın etrafından dolaşıp geri dönmek"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

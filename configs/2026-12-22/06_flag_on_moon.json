@@ -1,0 +1,46 @@
+{
+ "id": "06_flag_on_moon",
+ "src": "src/d3_a11broll.mp4",
+ "cuts": [
+  [
+   1438,
+   1452
+  ],
+  [
+   1455,
+   1483
+  ]
+ ],
+ "hook": "20 TEMMUZ 1969:\nAY'A BAYRAK",
+ "credit": "Apollo 11 · NASA arşivi · 1969 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 14.0,
+  "seed": 66
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Ay yüzeyinden canlı TV yayını, 1969"
+  ],
+  [
+   14.0,
+   24.8,
+   "Ay modülünün penceresinden: bayrak dikiliyor"
+  ],
+  [
+   25.0,
+   33.8,
+   "Ay'da yerçekimi Dünya'nınkinin yaklaşık 1/6'sı"
+  ],
+  [
+   34.0,
+   41.7,
+   "İnsanlığın Ay'daki ilk yürüyüşü ~2,5 saat sürdü"
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}

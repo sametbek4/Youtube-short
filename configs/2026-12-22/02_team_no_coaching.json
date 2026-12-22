@@ -1,0 +1,44 @@
+{
+ "id": "02_team_no_coaching",
+ "src": "src/d3_apollo13.mp4",
+ "transcript": "src/d3_apollo13.json",
+ "start": 1774.6,
+ "end": 1807.5,
+ "hook": "APOLLO 13'Ü\nKURTARAN EKİP",
+ "credit": "Apollo 13 uçuş kontrolü gazileri · NASA · 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 8.4,
+  "vol": 0.18,
+  "seed": 72
+ },
+ "tr": [
+  [
+   1774.7,
+   1783.0,
+   "En çok gurur duyduğum şey, ne yapacağını bilen bu ekibin parçası olmaktı."
+  ],
+  [
+   1783.1,
+   1792.6,
+   "Hiç tereddüt yoktu, kimse kaçmadı; ekip yapılması gerekenle yüzleşti."
+  ],
+  [
+   1792.8,
+   1797.0,
+   "Kimsenin yol göstermesine gerek kalmadı; kendiliğinden oldu."
+  ],
+  [
+   1797.0,
+   1802.4,
+   "Birbirimizi tanıyorduk, kimin neyi yapabileceğini biliyorduk."
+  ],
+  [
+   1802.5,
+   1807.4,
+   "Doğru insanları doğru yerlere koymaya özen gösterdik."
+  ]
+ ],
+ "batch": "2026-12-22",
+ "handle": "@KanalAdı"
+}
