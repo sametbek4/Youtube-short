@@ -1,0 +1,38 @@
+{
+ "id": "03_rooftop_chase",
+ "src": "src/d4_baby.mp4",
+ "start": 650.0,
+ "end": 694.0,
+ "hook": "HEMŞİRELER\nPEŞİNDE!",
+ "credit": "Bouncing Baby · Vim Comedy · 1916 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 0.8,
+  "seed": 83
+ },
+ "tr": [
+  [
+   650.2,
+   659.8,
+   "Çatı kapağından kaçış..."
+  ],
+  [
+   660.0,
+   669.8,
+   "Hemşire ordusu peşinde!"
+  ],
+  [
+   670.0,
+   681.8,
+   "Merdivenden duvara, duvardan çatıya"
+  ],
+  [
+   682.0,
+   693.6,
+   "Kaçış yok: herkes üstüne çullanıyor!"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

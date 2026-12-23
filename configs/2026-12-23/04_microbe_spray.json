@@ -1,0 +1,45 @@
+{
+ "id": "04_microbe_spray",
+ "src": "src/d4_microbes.mp4",
+ "cuts": [
+  [
+   122,
+   138
+  ],
+  [
+   199,
+   210
+  ],
+  [
+   258,
+   274
+  ]
+ ],
+ "hook": "MİKROP KORKUSU\nFENA BİTTİ",
+ "credit": "Afraid of Microbes · Pathé Frères · 1908 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 0.5,
+  "seed": 84
+ },
+ "tr": [
+  [
+   0.2,
+   15.8,
+   "Grip mikrobundan korkan adam herkesi dezenfektanla püskürtüyor"
+  ],
+  [
+   16.0,
+   26.8,
+   "Polisi bile!"
+  ],
+  [
+   27.0,
+   42.7,
+   "Sonunda yakalanıyor: bağlanıp suyla yıkanıyor!"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

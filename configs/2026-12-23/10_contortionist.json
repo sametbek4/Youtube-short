@@ -1,0 +1,38 @@
+{
+ "id": "10_contortionist",
+ "src": "src/d4_latina.mp4",
+ "start": 13.0,
+ "end": 58.0,
+ "hook": "BU VÜCUT\nNASIL BÜKÜLÜYOR?",
+ "credit": "Latina, Contortionist · Biograph · 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 6.0,
+  "seed": 90
+ },
+ "tr": [
+  [
+   13.2,
+   18.8,
+   "1905: kontorsiyonist Latina"
+  ],
+  [
+   19.0,
+   32.8,
+   "Vücudunu inanılmaz açılarla büküyor"
+  ],
+  [
+   33.0,
+   45.8,
+   "Başı neredeyse ayaklarına değiyor!"
+  ],
+  [
+   46.0,
+   57.6,
+   "Hepsi tek bir çekimde, 120 yıl önce"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

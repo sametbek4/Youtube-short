@@ -1,0 +1,48 @@
+{
+ "id": "01_square_peg",
+ "src": "src/d3_apollo13.mp4",
+ "start": 2022.9,
+ "end": 2063.2,
+ "hook": "KARE FİLTREYİ\nYUVARLAK DELİĞE",
+ "credit": "Apollo 13 uçuş kontrolü gazileri · NASA · 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 11.7,
+  "vol": 0.18,
+  "seed": 81
+ },
+ "tr": [
+  [
+   2023.0,
+   2027.4,
+   "En gurur duyduğum an: kare kutuyu yuvarlak deliğe uydurmayı bulmak."
+  ],
+  [
+   2028.5,
+   2034.5,
+   "Evet, işte kare olan bu."
+  ],
+  [
+   2034.6,
+   2043.5,
+   "Bu bir lityum hidroksit kutusu, küp şeklinde. Ay modülündekiler yuvarlaktı."
+  ],
+  [
+   2044.8,
+   2049.5,
+   "Çözüm: üstüne bir torba bantladık,"
+  ],
+  [
+   2049.9,
+   2056.3,
+   "torba çökmesin diye uçuş kitabının sert kapağıyla destekledik,"
+  ],
+  [
+   2056.4,
+   2063.0,
+   "ve arka tarafa skafandr hortumunu bağladık."
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

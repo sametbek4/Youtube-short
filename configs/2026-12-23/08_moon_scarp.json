@@ -1,0 +1,37 @@
+{
+ "id": "08_moon_scarp",
+ "src": "src/d4_scarp_a.mp4",
+ "start": 0.0,
+ "end": 30.0,
+ "hook": "AY YÜZEYİ\nÜZERİNDE UÇUŞ",
+ "credit": "LRO verisiyle görselleştirme · NASA Goddard · 2019 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 88
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "Apollo 17'nin iniş bölgesi, Ay"
+  ],
+  [
+   8.0,
+   15.8,
+   "NASA'nın LRO uydusunun verileriyle 3B görüntü"
+  ],
+  [
+   16.0,
+   23.8,
+   "Lee-Lincoln fay sarpı"
+  ],
+  [
+   24.0,
+   29.6,
+   "Ay soğudukça küçülüyor, yüzeyi böyle kırışıyor"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

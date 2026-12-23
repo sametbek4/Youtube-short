@@ -1,0 +1,45 @@
+{
+ "id": "05_apollo11_recovery",
+ "src": "src/d3_a11broll.mp4",
+ "cuts": [
+  [
+   1848,
+   1860
+  ],
+  [
+   1866,
+   1872
+  ],
+  [
+   1902,
+   1920
+  ]
+ ],
+ "hook": "AY'DAN DÖNÜŞ:\nOKYANUSA İNİŞ",
+ "credit": "Apollo 11 · NASA arşivi · 24 Temmuz 1969 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 12.0,
+  "seed": 85
+ },
+ "tr": [
+  [
+   0.2,
+   11.8,
+   "24 Temmuz 1969: Apollo 11 kapsülü Pasifik'te"
+  ],
+  [
+   12.0,
+   17.8,
+   "Ay'a inen ilk insanlar evde"
+  ],
+  [
+   18.0,
+   35.7,
+   "Kurtarma ekibi kapsülün çevresine yüzer bir halka kuruyor"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

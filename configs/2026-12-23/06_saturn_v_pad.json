@@ -1,0 +1,46 @@
+{
+ "id": "06_saturn_v_pad",
+ "src": "src/d3_a11broll.mp4",
+ "cuts": [
+  [
+   684,
+   698
+  ],
+  [
+   700,
+   730
+  ]
+ ],
+ "hook": "SATURN V'İN\nRAMPA KAMERASI",
+ "credit": "Apollo 11 · NASA arşivi · 16 Temmuz 1969 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 14.0,
+  "seed": 86
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "16 Temmuz 1969: kalkışı izleyen kalabalık"
+  ],
+  [
+   14.0,
+   24.8,
+   "Rampadaki kamera ateşin tam ortasında"
+  ],
+  [
+   25.0,
+   35.8,
+   "Saturn V: insanları Ay'a götüren roket"
+  ],
+  [
+   36.0,
+   43.7,
+   "Apollo 11, Ay'a doğru yola çıkıyor"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

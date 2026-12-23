@@ -1,0 +1,49 @@
+{
+ "id": "07_earth_from_iss",
+ "src": "src/d4_earthviews.mp4",
+ "cuts": [
+  [
+   15,
+   35
+  ],
+  [
+   50,
+   60
+  ],
+  [
+   135,
+   148
+  ]
+ ],
+ "hook": "UZAY İSTASYONUNDAN\nDÜNYA",
+ "credit": "Uluslararası Uzay İstasyonu · NASA · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 87
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Uzay İstasyonu Dünya'nın ~400 km üzerinde"
+  ],
+  [
+   10.0,
+   19.8,
+   "Her 90 dakikada bir Dünya'nın çevresini dolaşıyor"
+  ],
+  [
+   20.0,
+   29.8,
+   "Günde yaklaşık 16 gün doğumu görüyor"
+  ],
+  [
+   30.0,
+   42.7,
+   "İstasyona yanaşmış bir kargo aracı"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

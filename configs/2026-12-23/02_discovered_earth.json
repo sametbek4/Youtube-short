@@ -1,0 +1,54 @@
+{
+ "id": "02_discovered_earth",
+ "src": "src/d4_anders.mp4",
+ "transcript": "src/d4_anders.json",
+ "start": 303.5,
+ "end": 337.5,
+ "hook": "AY'A GİTTİK,\nDÜNYA'YI KEŞFETTİK",
+ "credit": "Bill Anders (Apollo 8) · NASA röportajı · 2023 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 10.0,
+  "vol": 0.18,
+  "seed": 82
+ },
+ "tr": [
+  [
+   303.7,
+   307.2,
+   "Bunu gerçekten söylediğime inanmak zor, çok şiirsel."
+  ],
+  [
+   308.3,
+   312.6,
+   "Ama 'Sizi en çok ne etkiledi?' diye sorduklarında"
+  ],
+  [
+   313.4,
+   319.7,
+   "dedim ki: Ay'ı keşfetmeye gittik, keşfettiğimiz şey Dünya oldu."
+  ],
+  [
+   320.1,
+   327.5,
+   "Earthrise'ı renkli filmle, uzun lensle çekme şansım oldu."
+  ],
+  [
+   328.4,
+   332.6,
+   "Gerçek çevreci şöhretim de bu kadar."
+  ],
+  [
+   332.6,
+   334.3,
+   "(Görüşmeci) Oldukça büyük bir şöhret."
+  ],
+  [
+   334.8,
+   337.4,
+   "(Görüşmeci) Evin değerini anlamak için bazen evden ayrılmak gerekir."
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}

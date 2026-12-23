@@ -1,0 +1,38 @@
+{
+ "id": "09_edison_stars",
+ "src": "src/d4_edison.mp4",
+ "start": 0.0,
+ "end": 43.0,
+ "hook": "1890'LARIN\nSÜPER YETENEKLERİ",
+ "credit": "Annie Oakley (1895) · Sandow (1894) · Edison · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 89
+ },
+ "tr": [
+  [
+   0.2,
+   6.4,
+   "Annie Oakley, 1895: 'Küçük Keskin Nişancı'"
+  ],
+  [
+   6.6,
+   12.8,
+   "Tüfeğiyle hedefleri tek tek vuruyor"
+  ],
+  [
+   13.2,
+   27.8,
+   "Eugen Sandow, 1894: dönemin en ünlü güçlü adamı"
+  ],
+  [
+   28.0,
+   42.6,
+   "Bu kaslar 130 yıl önce kameraya alındı"
+  ]
+ ],
+ "batch": "2026-12-23",
+ "handle": "@KanalAdı"
+}
