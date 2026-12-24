@@ -1,0 +1,53 @@
+{
+ "id": "06_christmas_in_space",
+ "src": "src/d5_xmas.mp4",
+ "transcript": "src/d5_xmas.json",
+ "start": 79.1,
+ "end": 124.0,
+ "hook": "UZAYDA NOEL:\nİSTASYONDAN MESAJ",
+ "credit": "Expedition 75 · Uzay İstasyonu · NASA · 23 Aralık 2026 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "vol": 0.2,
+  "seed": 96
+ },
+ "tr": [
+  [
+   79.2,
+   82.4,
+   "\"Noel'de seni en çok ne heyecanlandırıyor?\""
+  ],
+  [
+   82.5,
+   92.2,
+   "Bu yıl Noel'i ilk kez uzayda geçireceğim için heyecanlıyım."
+  ],
+  [
+   92.2,
+   97.5,
+   "Noel'i evden uzakta çok geçirdim, ama hiç gezegenden uzakta değil."
+  ],
+  [
+   97.7,
+   101.9,
+   "Dünya'daki bazı şeyleri özleyeceğiz ama bazıları burada da var:"
+  ],
+  [
+   102.0,
+   111.0,
+   "ağacımız, aile fotoğraflı çoraplarımız, sıkı dostluğumuz, bir şöminemiz..."
+  ],
+  [
+   111.8,
+   117.5,
+   "Dünya'daki dostlarımız ve ailemizle de bağlantıda olacağız."
+  ],
+  [
+   117.7,
+   123.7,
+   "Bizden size: tüm insanlığa çok, çok mutlu Noeller!"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

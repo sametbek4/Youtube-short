@@ -1,0 +1,50 @@
+{
+ "id": "07_jewel_sun",
+ "src": "src/d5_jewel.mp4",
+ "cuts": [
+  [
+   10,
+   26
+  ],
+  [
+   44,
+   58
+  ],
+  [
+   96,
+   104
+  ]
+ ],
+ "hook": "GÜNEŞ'İN\nGİZLİ RENKLERİ",
+ "credit": "SDO uydusu · NASA Goddard · 2013 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 16.0,
+  "seed": 97
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "NASA'nın SDO uydusundan Güneş"
+  ],
+  [
+   8.0,
+   15.8,
+   "Her dilim farklı bir dalga boyu, farklı bir sıcaklık"
+  ],
+  [
+   16.0,
+   29.8,
+   "Güneş lekeleri ve dev manyetik ilmekler"
+  ],
+  [
+   30.0,
+   37.7,
+   "Gözümüzün göremediği Güneş"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

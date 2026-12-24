@@ -1,0 +1,46 @@
+{
+ "id": "03_dentist",
+ "src": "src/d5_dentist.mp4",
+ "cuts": [
+  [
+   74,
+   94
+  ],
+  [
+   121,
+   145
+  ]
+ ],
+ "hook": "DİŞÇİ SIRASI\nKORKU FİLMİ GİBİ",
+ "credit": "At the Dentist's · Pathé Frères · 1907 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 20.0,
+  "seed": 93
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Bekleme salonunda dişi ağrıyan adamlar"
+  ],
+  [
+   10.0,
+   19.8,
+   "Dişçi kapıda: sıradaki!"
+  ],
+  [
+   20.0,
+   31.8,
+   "Diş çekimi başlıyor..."
+  ],
+  [
+   32.0,
+   43.7,
+   "Hasta direniyor, dişçi bırakmıyor!"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

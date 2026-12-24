@@ -1,0 +1,37 @@
+{
+ "id": "05_tr_christmas_1917",
+ "src": "src/d5_trxmas.mp4",
+ "start": 13.0,
+ "end": 46.5,
+ "hook": "109 YIL ÖNCE\nNOEL ZİYARETİ",
+ "credit": "TR Calls on Neighbors at Christmas · 1917 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 95
+ },
+ "tr": [
+  [
+   13.2,
+   21.8,
+   "Noel, 1917: Oyster Bay, New York"
+  ],
+  [
+   22.0,
+   30.8,
+   "Ellerde hediyelerle komşu ziyareti"
+  ],
+  [
+   31.0,
+   38.8,
+   "Eski ABD Başkanı Theodore Roosevelt de geliyor"
+  ],
+  [
+   39.0,
+   46.2,
+   "Kayda geçmiş 109 yıllık bir Noel anı"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

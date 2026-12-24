@@ -1,0 +1,33 @@
+{
+ "id": "09_dislocation",
+ "src": "src/d5_disloc.mp4",
+ "start": 13.0,
+ "end": 37.0,
+ "hook": "ELLERİNİ HİÇ\nAYIRMADAN!",
+ "credit": "Latina, Dislocation Act · Biograph · 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 99
+ },
+ "tr": [
+  [
+   13.2,
+   18.8,
+   "1905: Latina'nın 'çıkık' numarası"
+  ],
+  [
+   19.0,
+   26.8,
+   "Kenetli kollarını başının üstünden geçiriyor..."
+  ],
+  [
+   27.0,
+   36.6,
+   "...sırtına kadar, elleri hiç ayrılmadan!"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

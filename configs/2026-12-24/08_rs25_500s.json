@@ -1,0 +1,52 @@
+{
+ "id": "08_rs25_500s",
+ "src": "src/d5_rs25.mp4",
+ "cuts": [
+  [
+   7,
+   30
+  ],
+  [
+   500,
+   522
+  ]
+ ],
+ "hook": "8 DAKİKA\nDURMADAN ATEŞ",
+ "credit": "RS-25 testi · NASA Stennis · 31 Ekim 2018 · Kamu malı",
+ "orig_vol": 0.5,
+ "music": {
+  "style": "hype",
+  "drop_at": 4.0,
+  "vol": 0.35,
+  "seed": 98
+ },
+ "tr": [
+  [
+   0.2,
+   3.8,
+   "Ateşleme..."
+  ],
+  [
+   4.0,
+   12.8,
+   "RS-25 motoru tam güçte, NASA Stennis test standında"
+  ],
+  [
+   13.0,
+   22.8,
+   "Bu motorlar SLS Ay roketine güç veriyor"
+  ],
+  [
+   23.0,
+   32.8,
+   "Ateşleme yaklaşık 500 saniye sürdü"
+  ],
+  [
+   33.0,
+   44.7,
+   "...ve motor kapatıldı."
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

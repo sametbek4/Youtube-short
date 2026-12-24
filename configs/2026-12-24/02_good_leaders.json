@@ -1,0 +1,39 @@
+{
+ "id": "02_good_leaders",
+ "src": "src/d3_apollo13.mp4",
+ "transcript": "src/d3_apollo13.json",
+ "start": 1848.3,
+ "end": 1888.6,
+ "hook": "İYİ LİDER\nNE YAPAR?",
+ "credit": "Apollo 13 uçuş kontrolü gazileri · NASA · 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 17.3,
+  "vol": 0.18,
+  "seed": 92
+ },
+ "tr": [
+  [
+   1848.4,
+   1855.7,
+   "Üstümüzdeki liderlere bakıyorum: hepsi"
+  ],
+  [
+   1855.7,
+   1865.5,
+   "'Size nasıl yardım edebiliriz?' modundaydı, 'gel bana brifing ver' değil."
+  ],
+  [
+   1865.6,
+   1877.4,
+   "Programı yönetenlerle uygulayanlar arasında güven vardı ve bu güven mutlaktı."
+  ],
+  [
+   1877.4,
+   1888.4,
+   "Arkamızda oturanların işimizi yapmamıza izin vermesini ne kadar övsem az."
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

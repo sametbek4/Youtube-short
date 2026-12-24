@@ -1,0 +1,45 @@
+{
+ "id": "04_little_dog",
+ "src": "src/d5_dog.mp4",
+ "cuts": [
+  [
+   70,
+   90
+  ],
+  [
+   230,
+   240
+  ],
+  [
+   264,
+   278
+  ]
+ ],
+ "hook": "KÜÇÜK KÖPEĞİN\nİNTİKAMI",
+ "credit": "Lost a Pretty Little Dog · Pathé Frères · 1908 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 30.0,
+  "seed": 94
+ },
+ "tr": [
+  [
+   0.2,
+   19.8,
+   "Kadın eve küçük bir köpek getiriyor; kocası hiç memnun değil"
+  ],
+  [
+   20.0,
+   29.8,
+   "Koca köpeği gizlice çaldırıyor, ama köpek ödül karşılığı geri geliyor..."
+  ],
+  [
+   30.0,
+   43.7,
+   "Kocanın intikamı: eve dört dev köpekle dönüyor!"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "01_greatest_chapters",
+ "src": "src/d5_cbt.mp4",
+ "transcript": "src/d5_cbt.json",
+ "start": 152.9,
+ "end": 188.2,
+ "hook": "EN BÜYÜK BÖLÜMLER\nHENÜZ YAZILMADI",
+ "credit": "C. Blackwell-Thompson · Artemis II · NASA · 2026 · Kamu malı",
+ "override": [
+  {
+   "start": 165.0,
+   "end": 167.8,
+   "text": "to remind us"
+  }
+ ],
+ "music": {
+  "style": "epic",
+  "drop_at": 15.8,
+  "vol": 0.2,
+  "seed": 91
+ },
+ "tr": [
+  [
+   153.2,
+   156.5,
+   "Ülkemizin mirasına bir dönüm noktası daha ekliyoruz,"
+  ],
+  [
+   157.5,
+   163.7,
+   "bu ülkeyi kuran cesur keşif ruhuyla."
+  ],
+  [
+   165.0,
+   176.6,
+   "Artemis bize hatırlatıyor: en büyük bölümlerimiz henüz yazılmadı. Ay'a dönüyoruz, bir gün de Mars'a."
+  ],
+  [
+   177.0,
+   180.0,
+   "Emekleriniz için teşekkürler. Bu ekiple gurur duyuyorum,"
+  ],
+  [
+   180.0,
+   187.9,
+   "bir parçası olmaktan gurur duyuyorum. Tebrikler! Haydi Artemis!"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}

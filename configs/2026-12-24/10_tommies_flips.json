@@ -1,0 +1,40 @@
+{
+ "id": "10_tommies_flips",
+ "src": "src/d5_tommies.mp4",
+ "start": 30.0,
+ "end": 72.0,
+ "fg_crop": "1080:810:180:230",
+ "pre": "eq=contrast=1.35:brightness=-0.06",
+ "hook": "1918'DEN\nTAKLA USTALARI",
+ "credit": "Three Jumping Tommies · 1918 · Library of Congress · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 2.0,
+  "seed": 100
+ },
+ "tr": [
+  [
+   30.2,
+   39.8,
+   "1918: asker kıyafetli üç akrobat"
+  ],
+  [
+   40.0,
+   51.8,
+   "Takla üstüne takla"
+  ],
+  [
+   52.0,
+   61.8,
+   "Birbirinin üstünden atlayışlar"
+  ],
+  [
+   62.0,
+   71.6,
+   "Hepsi 108 yıl önce kameraya alındı"
+  ]
+ ],
+ "batch": "2026-12-24",
+ "handle": "@KanalAdı"
+}
