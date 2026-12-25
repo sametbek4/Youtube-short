@@ -1,0 +1,50 @@
+{
+ "id": "03_touching_plea",
+ "src": "src/d6_pleading.mp4",
+ "cuts": [
+  [
+   17,
+   30
+  ],
+  [
+   39,
+   47
+  ],
+  [
+   57,
+   79
+  ]
+ ],
+ "hook": "AVUKAT AĞLADI,\nMÜVEKKİL...",
+ "credit": "A Touching Pleading · Pathé Frères · 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 21.0,
+  "seed": 103
+ },
+ "tr": [
+  [
+   0.2,
+   12.8,
+   "Avukat müvekkilini duygulu bir konuşmayla savunuyor..."
+  ],
+  [
+   13.0,
+   20.8,
+   "Mahkûm gözyaşlarına boğuluyor"
+  ],
+  [
+   21.0,
+   32.8,
+   "Avukat da dayanamıyor: kucaklaşıyorlar..."
+  ],
+  [
+   33.0,
+   42.7,
+   "...ve mahkûm avukatın saatini cebinden aşırıyor!"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

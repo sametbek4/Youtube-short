@@ -1,0 +1,49 @@
+{
+ "id": "01_best_friends",
+ "src": "src/d6_bond.mp4",
+ "transcript": "src/d6_bond.json",
+ "start": 0.0,
+ "end": 42.0,
+ "hook": "ARKADAŞ GİTTİK,\nEN YAKIN DOST DÖNDÜK",
+ "credit": "Reid Wiseman · Artemis II komutanı · NASA · 16 Nisan 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 34.7,
+  "vol": 0.18,
+  "seed": 101
+ },
+ "tr": [
+  [
+   0.0,
+   4.7,
+   "Her şeyden önce Victor, Christina, Jeremy: teşekkürler."
+  ],
+  [
+   4.8,
+   11.8,
+   "İnanılmaz bir maceraydı; bu ekip ve birbirimize destek sayesinde oldu."
+  ],
+  [
+   11.9,
+   18.3,
+   "Sonsuza dek bağlıyız. Dört insan aile olmadan ancak bu kadar yakın olabilir."
+  ],
+  [
+   19.2,
+   26.9,
+   "Ekipteki herkes baştan sona birbirini ayağa kaldırdı. Size ne kadar teşekkür etsem az."
+  ],
+  [
+   26.9,
+   34.0,
+   "Küçük bir grupla uzun süre, hatta 10 gün birlikte yaşamak zordur."
+  ],
+  [
+   34.7,
+   41.3,
+   "Ama dünyaya şunu söylüyorum: arkadaş olarak fırlatıldık, en yakın dost olarak döndük."
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

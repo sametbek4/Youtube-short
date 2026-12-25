@@ -1,0 +1,48 @@
+{
+ "id": "05_collins_return",
+ "src": "src/d6_collins.mp4",
+ "transcript": "src/d6_collins.json",
+ "start": 40.9,
+ "end": 81.2,
+ "hook": "50 YIL SONRA\nAYNI KORİDORDA",
+ "credit": "Michael Collins & Bob Cabana · Kennedy Uzay Merkezi · NASA · 2019 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "vol": 0.2,
+  "seed": 105
+ },
+ "tr": [
+  [
+   41.0,
+   43.6,
+   "Fotoğrafını bulalım... İşte Neil."
+  ],
+  [
+   45.0,
+   49.6,
+   "Ben şu gruptaydım, bir yerlerde. — İşte oradasın."
+  ],
+  [
+   51.7,
+   59.0,
+   "Bize ilham verdiniz. Siz Ay'a giderken ben Deniz Harp Okulu'nda öğrenciydim."
+  ],
+  [
+   59.0,
+   64.0,
+   "Bundan 50 yıl önce buradan çıktınız..."
+  ],
+  [
+   74.2,
+   80.0,
+   "herkes kapıda tezahürat yaparken siz rampaya gitmek için asansöre biniyordunuz."
+  ],
+  [
+   80.0,
+   81.1,
+   "Evet, sanırım öyle."
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

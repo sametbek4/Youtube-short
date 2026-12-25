@@ -1,0 +1,38 @@
+{
+ "id": "10_japanese_acrobats",
+ "src": "src/d6_japan.mp4",
+ "start": 86.0,
+ "end": 130.0,
+ "hook": "AYAKLARIYLA\nÇOCUĞU UÇURUYOR",
+ "credit": "Japanese Acrobats · Edison · 1904 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 4.0,
+  "seed": 110
+ },
+ "tr": [
+  [
+   86.2,
+   95.8,
+   "1904: sırtüstü yatan akrobat"
+  ],
+  [
+   96.0,
+   107.8,
+   "Ortağını ayaklarının üstünde dengeliyor"
+  ],
+  [
+   108.0,
+   118.8,
+   "Havada takla... ve yine ayaklarına iniş!"
+  ],
+  [
+   119.0,
+   129.6,
+   "122 yıl önce Edison stüdyosunda"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

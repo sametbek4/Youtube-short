@@ -1,0 +1,38 @@
+{
+ "id": "09_foot_jugglers",
+ "src": "src/d6_kawana.mp4",
+ "start": 55.0,
+ "end": 99.0,
+ "hook": "AYAKLARIYLA\nVARİL ÇEVİRİYORLAR",
+ "credit": "Kawana Trio · 1918 · Library of Congress · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 5.0,
+  "seed": 109
+ },
+ "tr": [
+  [
+   55.2,
+   64.8,
+   "1918: 'ayak jonglörleri' Kawana Üçlüsü"
+  ],
+  [
+   65.0,
+   76.8,
+   "Sırtüstü yatıp varilleri ayaklarıyla çeviriyorlar"
+  ],
+  [
+   77.0,
+   87.8,
+   "Fıçıyı havaya atıp yine ayakla yakalıyorlar"
+  ],
+  [
+   88.0,
+   98.6,
+   "Bir an bile düşürmeden!"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

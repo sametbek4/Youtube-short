@@ -1,0 +1,50 @@
+{
+ "id": "06_tr_july4_1903",
+ "src": "src/d6_tr1903.mp4",
+ "cuts": [
+  [
+   47,
+   72
+  ],
+  [
+   138,
+   150
+  ],
+  [
+   162,
+   170
+  ]
+ ],
+ "hook": "BAŞKAN ROOSEVELT\nHALKA SESLENİYOR",
+ "credit": "Pres. Roosevelt's Fourth of July Oration · Biograph · 1903 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 25.0,
+  "seed": 106
+ },
+ "tr": [
+  [
+   0.2,
+   12.8,
+   "4 Temmuz 1903: Başkan Theodore Roosevelt kalabalığa konuşuyor"
+  ],
+  [
+   13.0,
+   24.8,
+   "ABD'nin Bağımsızlık Günü kutlaması"
+  ],
+  [
+   25.0,
+   36.8,
+   "Kalabalık Başkan'ı uğurluyor"
+  ],
+  [
+   37.0,
+   44.7,
+   "123 yıl önceki bir 4 Temmuz"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

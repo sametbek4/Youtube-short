@@ -1,0 +1,37 @@
+{
+ "id": "07_hurricane_franklin",
+ "src": "src/d6_franklin.mp4",
+ "start": 254.0,
+ "end": 298.0,
+ "hook": "KASIRGANIN GÖZÜ\nUZAYDAN",
+ "credit": "Franklin Kasırgası · Uzay İstasyonu · NASA · Ağustos 2023 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 107
+ },
+ "tr": [
+  [
+   254.2,
+   265.8,
+   "Franklin Kasırgası, Uzay İstasyonu'ndan görünüyor"
+  ],
+  [
+   266.0,
+   277.8,
+   "Ortadaki açıklık: kasırganın 'gözü'"
+  ],
+  [
+   278.0,
+   287.8,
+   "Gözün içinde hava sakindir; çevresinde en güçlü rüzgârlar eser"
+  ],
+  [
+   288.0,
+   297.6,
+   "Atlantik Okyanusu, Ağustos 2023"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

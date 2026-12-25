@@ -1,0 +1,46 @@
+{
+ "id": "04_rube_mandy",
+ "src": "src/d6_rube.mp4",
+ "cuts": [
+  [
+   185,
+   207
+  ],
+  [
+   686,
+   708
+  ]
+ ],
+ "hook": "1903'TE\nLUNAPARK MACERASI",
+ "credit": "Rube and Mandy at Coney Island · Edison · 1903 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 104
+ },
+ "tr": [
+  [
+   0.2,
+   10.8,
+   "1903, Coney Island: köylü çift Rube ve Mandy"
+  ],
+  [
+   11.0,
+   21.8,
+   "Eğlence parkındaki oyuncakta yuvarlanıyorlar!"
+  ],
+  [
+   22.0,
+   32.8,
+   "Sonra yemek molası..."
+  ],
+  [
+   33.0,
+   43.7,
+   "Yüzlerindeki ifadelere bakın!"
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}

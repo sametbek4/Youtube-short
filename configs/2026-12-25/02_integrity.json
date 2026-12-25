@@ -1,0 +1,49 @@
+{
+ "id": "02_integrity",
+ "src": "src/d6_integ.mp4",
+ "transcript": "src/d6_integ.json",
+ "start": 0.4,
+ "end": 43.0,
+ "hook": "DÜŞTÜĞÜNDE SENİ\nKALDIRAN EKİP",
+ "credit": "Reid Wiseman · Artemis II komutanı · NASA · 16 Nisan 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 28.1,
+  "vol": 0.18,
+  "seed": 102
+ },
+ "tr": [
+  [
+   0.5,
+   3.6,
+   "Dürüstlük 1 ya da 0 değildir; ya vardır ya yoktur diye bir şey yok."
+  ],
+  [
+   4.1,
+   13.8,
+   "Dürüstlüğün içinde de dışında da olabilirsin. İtiraf edeyim, manzara beni bazen işten kopardı."
+  ],
+  [
+   15.5,
+   22.3,
+   "Tanık olduğumuz şey çok güzeldi, ama günün sonunda görevi de yapmak zorundasın."
+  ],
+  [
+   22.5,
+   28.0,
+   "Her birimizin bir anlığına çizginin dışına düştüğü anlar oldu."
+  ],
+  [
+   28.1,
+   36.9,
+   "Aracımıza 'Integrity' (Dürüstlük) adını verdik; bu kelime dördümüzü birbirine bağladı."
+  ],
+  [
+   37.2,
+   42.8,
+   "Biri düştüğünde diğer üçünün onu geri çekmesini izlemek muhteşemdi."
+  ]
+ ],
+ "batch": "2026-12-25",
+ "handle": "@KanalAdı"
+}
