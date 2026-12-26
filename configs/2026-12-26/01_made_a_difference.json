@@ -1,0 +1,49 @@
+{
+ "id": "01_made_a_difference",
+ "src": "src/d7_heart.mp4",
+ "transcript": "src/d7_heart.json",
+ "start": 0.0,
+ "end": 38.6,
+ "hook": "\"GERÇEKTEN BİR FARK\nYARATTIN\"",
+ "credit": "Christina Koch · Artemis II · NASA · 16 Nisan 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 24.0,
+  "vol": 0.18,
+  "seed": 111
+ },
+ "tr": [
+  [
+   0.0,
+   5.4,
+   "Ailelerimizle birkaç kez konuştuğumuzda öğrendik ki bir etki olmuş,"
+  ],
+  [
+   5.4,
+   11.0,
+   "izleyici sayısı değil; olumlu bir etki, tüm sınırların"
+  ],
+  [
+   11.0,
+   17.9,
+   "ve kimliklerin ötesine geçen. Eşim görüntülü görüşmede gözlerime bakıp"
+  ],
+  [
+   17.9,
+   23.7,
+   "'Hayır, gerçekten bir fark yarattın' dediğinde gözlerim doldu."
+  ],
+  [
+   23.7,
+   28.9,
+   "'Tek istediğimiz buydu' dedim. Şimdiki fark şu:"
+  ],
+  [
+   28.9,
+   38.4,
+   "bunu birlikte yaptık. Kalplerinizi yanımızda götürdük, kalpleriniz kalplerimizi yükseltti."
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

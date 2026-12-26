@@ -1,0 +1,32 @@
+{
+ "id": "10_frozen_niagara",
+ "src": "src/d7_niagara.mp4",
+ "start": 13.0,
+ "end": 37.0,
+ "hook": "DONMUŞ\nNİAGARA, 1896",
+ "credit": "American Falls from Above · Edison · 1896 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 120
+ },
+ "tr": [
+  [
+   13.2,
+   20.8,
+   "Aralık 1896: Niagara Şelalesi, Amerikan tarafı"
+  ],
+  [
+   21.0,
+   28.8,
+   "Her yer buzla kaplı, su akmaya devam ediyor"
+  ],
+  [
+   29.0,
+   36.6,
+   "Şelalenin kenarında fotoğrafçılar"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

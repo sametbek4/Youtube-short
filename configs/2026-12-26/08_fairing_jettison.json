@@ -1,0 +1,38 @@
+{
+ "id": "08_fairing_jettison",
+ "src": "src/d7_saj.mp4",
+ "start": 2.0,
+ "end": 42.0,
+ "hook": "ORION KABUĞUNU\nATIYOR",
+ "credit": "Orion güneş paneli kamerası · Artemis II · NASA · 1 Nisan 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.5,
+  "seed": 118
+ },
+ "tr": [
+  [
+   2.2,
+   6.8,
+   "Artemis II, kalkıştan kısa süre sonra"
+  ],
+  [
+   7.0,
+   13.8,
+   "Koruyucu kaplama panelleri ayrılıyor!"
+  ],
+  [
+   14.0,
+   27.8,
+   "Orion'un güneş paneli kanadındaki kameradan Dünya"
+  ],
+  [
+   28.0,
+   41.6,
+   "İçeride Ay'a giden 4 astronot"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

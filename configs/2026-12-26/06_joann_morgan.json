@@ -1,0 +1,49 @@
+{
+ "id": "06_joann_morgan",
+ "src": "src/d7_morgan.mp4",
+ "transcript": "src/d7_morgan.json",
+ "start": 0.0,
+ "end": 36.0,
+ "hook": "APOLLO 11'İN\nTEK KADIN MÜHENDİSİ",
+ "credit": "JoAnn Morgan · Kennedy Uzay Merkezi · NASA · 16 Temmuz 2019 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 27.1,
+  "vol": 0.18,
+  "seed": 116
+ },
+ "tr": [
+  [
+   0.0,
+   7.8,
+   "(Sunucu) Yükselişinizde karşılaştığınız zorluklardan bahseder misiniz?"
+  ],
+  [
+   8.9,
+   14.6,
+   "Bazı erkekler değişime direnir; iş yerlerine bir kadının gelmesi bir değişimdi."
+  ],
+  [
+   15.4,
+   23.3,
+   "Rahatsız edici küçük şeyler oldu, ama Florida'daki sivrisinekler gibi:"
+  ],
+  [
+   23.8,
+   26.8,
+   "kovarsın, biter, yoluna devam edersin."
+  ],
+  [
+   27.1,
+   30.6,
+   "Bu işe tutkuyla bağlıydım, parçası olmak istedim."
+  ],
+  [
+   30.6,
+   35.6,
+   "Elde edeceğimiz yeni bilgi öyle derindi ki uğruna hayatımı vermeye değerdi."
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "09_cheriff_1894",
+ "src": "src/d7_cheriff_sa.mp4",
+ "start": 0.0,
+ "end": 23.0,
+ "hook": "132 YIL ÖNCE\nAKROBASİ",
+ "credit": "Hadj Cheriff · Edison · 1894 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 119
+ },
+ "tr": [
+  [
+   0.2,
+   6.8,
+   "1894, Edison stüdyosu: Hadj Cheriff"
+  ],
+  [
+   7.0,
+   14.8,
+   "Amuda kalkış, çark, sıçrayış..."
+  ],
+  [
+   15.0,
+   22.6,
+   "(Görüntü yavaşlatıldı)"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

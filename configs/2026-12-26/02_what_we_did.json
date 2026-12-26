@@ -1,0 +1,49 @@
+{
+ "id": "02_what_we_did",
+ "src": "src/d7_whatwe.mp4",
+ "transcript": "src/d7_whatwe.json",
+ "start": 2.3,
+ "end": 40.4,
+ "hook": "\"SİZ DEĞİL,\nBİZ YAPTIK\"",
+ "credit": "Artemis II mürettebatı · NASA · 16 Nisan 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 13.9,
+  "vol": 0.18,
+  "seed": 112
+ },
+ "tr": [
+  [
+   2.4,
+   9.6,
+   "Sorunuzu seviyorum ama 'siz dördünüz ne yaptınız' diyorsunuz; biz öyle görmüyoruz."
+  ],
+  [
+   9.6,
+   15.9,
+   "Soru 'biz ne yaptık' olmalı. Gidip yapacağımızı söylediğimiz şeyi yaptık."
+  ],
+  [
+   16.7,
+   23.2,
+   "Tek gördüğümüz bir kameraydı; Dünya ile bağımızı büyük ölçüde kaybettik."
+  ],
+  [
+   23.6,
+   30.0,
+   "Elimizdekine sarıldık: birbirimize ve görev kontrole."
+  ],
+  [
+   30.5,
+   35.6,
+   "Bunu yapabildik çünkü desteklendik, bize 'git, sen ol, işini yap' dendi."
+  ],
+  [
+   35.6,
+   40.3,
+   "'Mükemmel olmayacak ama yeterince iyi olacak' dedik. Yeterince iyiymiş."
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

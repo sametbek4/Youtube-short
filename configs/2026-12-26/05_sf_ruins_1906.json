@@ -1,0 +1,46 @@
+{
+ "id": "05_sf_ruins_1906",
+ "src": "src/d7_sfdis.mp4",
+ "cuts": [
+  [
+   15,
+   38
+  ],
+  [
+   124,
+   145
+  ]
+ ],
+ "hook": "DEPREMDEN SONRA\nSAN FRANCISCO",
+ "credit": "San Francisco After the Earthquake and Fire · 1906 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 23.0,
+  "seed": 115
+ },
+ "tr": [
+  [
+   0.2,
+   11.8,
+   "1906: depremden sonra San Francisco sokakları"
+  ],
+  [
+   12.0,
+   22.8,
+   "Ayakta kalan binalar bile harabe"
+  ],
+  [
+   23.0,
+   33.8,
+   "ABD Darphanesi'nin tepesinden Market Caddesi"
+  ],
+  [
+   34.0,
+   43.7,
+   "Şehir 3 gün süren yangınla yerle bir oldu"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

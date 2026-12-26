@@ -1,0 +1,46 @@
+{
+ "id": "03_flood_revenge",
+ "src": "src/d7_nasty.mp4",
+ "cuts": [
+  [
+   842,
+   870
+  ],
+  [
+   912,
+   928
+  ]
+ ],
+ "hook": "ATÖLYEYİ\nSU BASTI!",
+ "credit": "Ambrose's Nasty Temper · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 0.8,
+  "seed": 113
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Kovulan Ambrose'un intikamı: atölye sular altında!"
+  ],
+  [
+   10.0,
+   19.8,
+   "Herkes suyun içinde çırpınıyor"
+  ],
+  [
+   20.0,
+   27.8,
+   "Fıçılar, kutular, insanlar yüzüyor..."
+  ],
+  [
+   28.0,
+   43.7,
+   "...ve polis olay yerinde!"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

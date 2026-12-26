@@ -1,0 +1,46 @@
+{
+ "id": "04_king_wife",
+ "src": "src/d7_lofty.mp4",
+ "cuts": [
+  [
+   132,
+   140
+  ],
+  [
+   159,
+   195
+  ]
+ ],
+ "hook": "KRAL EŞ ARIYOR:\nHERKES SARAYA!",
+ "credit": "Ambrose's Lofty Perch · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.0,
+  "seed": 114
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "Ferman: Kral Ambrose kendine bir eş arıyor!"
+  ],
+  [
+   8.0,
+   21.8,
+   "Ülkenin genç kızları saraya çağrıldı"
+  ],
+  [
+   22.0,
+   32.8,
+   "Kral tahtında, adaylar sırada..."
+  ],
+  [
+   33.0,
+   43.7,
+   "Bu seçim hiç kolay olmayacak!"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}

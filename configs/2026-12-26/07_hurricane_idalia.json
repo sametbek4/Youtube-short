@@ -1,0 +1,37 @@
+{
+ "id": "07_hurricane_idalia",
+ "src": "src/d7_idalia.mp4",
+ "start": 400.0,
+ "end": 444.0,
+ "hook": "UZAYDAN\nİDALİA KASIRGASI",
+ "credit": "Idalia Kasırgası · Uzay İstasyonu · NASA · 29 Ağustos 2023 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 117
+ },
+ "tr": [
+  [
+   400.2,
+   411.8,
+   "Idalia Kasırgası, Uzay İstasyonu'ndan"
+  ],
+  [
+   412.0,
+   423.8,
+   "Meksika Körfezi, 29 Ağustos 2023"
+  ],
+  [
+   424.0,
+   433.8,
+   "Spiral bulut kolları kilometrelerce uzanıyor"
+  ],
+  [
+   434.0,
+   443.6,
+   "İstasyon kasırganın üzerinden geçiyor"
+  ]
+ ],
+ "batch": "2026-12-26",
+ "handle": "@KanalAdı"
+}
