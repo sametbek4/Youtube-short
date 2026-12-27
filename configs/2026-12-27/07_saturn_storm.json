@@ -1,0 +1,45 @@
+{
+ "id": "07_saturn_storm",
+ "src": "src/d8_saturn.mp4",
+ "cuts": [
+  [
+   17,
+   31
+  ],
+  [
+   63,
+   73
+  ],
+  [
+   87,
+   101
+  ]
+ ],
+ "hook": "SATÜRN'DE\nDEV FIRTINA",
+ "credit": "Cassini verisi · NASA Goddard · 2012 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 14.0,
+  "seed": 127
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Aralık 2010: Satürn'de dev bir fırtına başladı"
+  ],
+  [
+   14.0,
+   23.8,
+   "NASA'nın Cassini uzay aracı fırtınayı izledi"
+  ],
+  [
+   24.0,
+   37.7,
+   "Fırtına sonunda gezegenin çevresini tamamen sardı"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

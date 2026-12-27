@@ -1,0 +1,38 @@
+{
+ "id": "03_cafe_fight",
+ "src": "src/d8_washday.mp4",
+ "start": 908.0,
+ "end": 950.0,
+ "hook": "PARKTA KAVGA:\nPOLİS DE KARIŞTI",
+ "credit": "Mabel and Fatty's Wash Day · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 16.0,
+  "seed": 123
+ },
+ "tr": [
+  [
+   908.2,
+   915.8,
+   "Parktaki kafede sakin bir an..."
+  ],
+  [
+   916.0,
+   923.8,
+   "...ama kıskanç biri gelince işler karışıyor"
+  ],
+  [
+   924.0,
+   933.8,
+   "Kavga başladı!"
+  ],
+  [
+   934.0,
+   949.6,
+   "Polis de işin içine giriyor!"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

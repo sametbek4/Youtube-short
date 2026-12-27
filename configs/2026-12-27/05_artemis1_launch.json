@@ -1,0 +1,47 @@
+{
+ "id": "05_artemis1_launch",
+ "src": "src/d8_a1launch.mp4",
+ "cuts": [
+  [
+   37,
+   72
+  ],
+  [
+   92,
+   101
+  ]
+ ],
+ "hook": "GECEYİ GÜNDÜZE\nÇEVİREN KALKIŞ",
+ "credit": "Artemis I · NASA · 16 Kasım 2022 · Kamu malı",
+ "orig_vol": 0.6,
+ "music": {
+  "style": "epic",
+  "drop_at": 6.0,
+  "vol": 0.3,
+  "seed": 125
+ },
+ "tr": [
+  [
+   0.2,
+   5.8,
+   "16 Kasım 2022, gece: Artemis I"
+  ],
+  [
+   6.0,
+   17.8,
+   "SLS roketi ilk kez ateşleniyor"
+  ],
+  [
+   18.0,
+   29.8,
+   "Yaklaşık 4.000 ton itki geceyi aydınlatıyor"
+  ],
+  [
+   30.0,
+   43.7,
+   "İnsansız Orion kapsülü Ay'a doğru yola çıkıyor"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "06_x59_first_flight",
+ "src": "src/d8_x59.mp4",
+ "cuts": [
+  [
+   36,
+   48
+  ],
+  [
+   116,
+   138
+  ],
+  [
+   373,
+   383
+  ]
+ ],
+ "hook": "SESSİZ SÜPERSONİK:\nX-59 İLK UÇUŞTA",
+ "credit": "X-59 · NASA Armstrong · 28 Ekim 2025 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 12.0,
+  "seed": 126
+ },
+ "tr": [
+  [
+   0.2,
+   11.8,
+   "28 Ekim 2025: NASA'nın X-59 uçağı ilk kez havalanıyor"
+  ],
+  [
+   12.0,
+   24.8,
+   "Ses hızını aşarken patlama yerine hafif bir 'güm' sesi çıkarmak için tasarlandı"
+  ],
+  [
+   25.0,
+   33.8,
+   "Uzun, sivri burnu şok dalgalarını dağıtıyor"
+  ],
+  [
+   34.0,
+   43.7,
+   "İlk uçuş tamamlandı: iniş!"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

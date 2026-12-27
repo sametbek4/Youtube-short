@@ -1,0 +1,44 @@
+{
+ "id": "02_part_of_team",
+ "src": "src/d8_morgan.mp4",
+ "transcript": "src/d8_morgan.json",
+ "start": 3.6,
+ "end": 43.6,
+ "hook": "\"SADECE İŞİMİ\nYAPIYORDUM\"",
+ "credit": "JoAnn Morgan · Kennedy Uzay Merkezi · NASA · 16 Temmuz 2019 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 19.0,
+  "vol": 0.18,
+  "seed": 122
+ },
+ "tr": [
+  [
+   3.8,
+   10.7,
+   "Ben sadece işimi yapıyordum ve orada olduğum için çok heyecanlıydım."
+  ],
+  [
+   11.5,
+   18.7,
+   "O zamana kadar Apollo 8, 9 ve 10'un yakıt dolumlarında bu odadaki erkeklerle çalışmıştım."
+  ],
+  [
+   19.0,
+   27.8,
+   "Kalkış sırasında o konsolda hiç oturmamıştım; Apollo 11 ilk fırsatımdı."
+  ],
+  [
+   27.8,
+   37.9,
+   "Bu yüzden iki kat heyecanlıydı; çoğu erkek kalkışı daha önce yaşamıştı."
+  ],
+  [
+   38.1,
+   43.5,
+   "O kalkıştan sonra kendimi fırlatma ekibinin tam bir üyesi olarak hissettim."
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

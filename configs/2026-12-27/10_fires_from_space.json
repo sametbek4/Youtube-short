@@ -1,0 +1,32 @@
+{
+ "id": "10_fires_from_space",
+ "src": "src/d8_fires.mp4",
+ "start": 4.0,
+ "end": 27.5,
+ "hook": "YANGINLAR\nUZAYDAN GÖRÜNÜYOR",
+ "credit": "NASA uyduları · Ekim 2017 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 130
+ },
+ "tr": [
+  [
+   4.2,
+   9.8,
+   "Ekim 2017: Kaliforniya yangınlarının dumanı"
+  ],
+  [
+   10.0,
+   16.8,
+   "Termal görüntüde kırmızı noktalar: aktif yangınlar"
+  ],
+  [
+   17.0,
+   27.3,
+   "Duman, ~1,6 milyon km (1 milyon mil) uzaktan bile görünüyor"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

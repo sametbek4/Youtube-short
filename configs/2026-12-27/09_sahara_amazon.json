@@ -1,0 +1,49 @@
+{
+ "id": "09_sahara_amazon",
+ "src": "src/d8_dust.mp4",
+ "cuts": [
+  [
+   26,
+   40
+  ],
+  [
+   53,
+   70
+  ],
+  [
+   93,
+   99
+  ]
+ ],
+ "hook": "SAHRA'NIN TOZU\nAMAZON'U BESLİYOR",
+ "credit": "CALIPSO uydusu · NASA Goddard · 2015 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 129
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Rüzgâr her yıl Sahra'dan ~182 milyon ton toz kaldırıyor"
+  ],
+  [
+   14.0,
+   22.8,
+   "NASA'nın CALIPSO uydusu tozu 3 boyutlu izledi"
+  ],
+  [
+   23.0,
+   30.8,
+   "~27,7 milyon tonu Amazon havzasına düşüyor"
+  ],
+  [
+   31.0,
+   36.7,
+   "İçindeki fosfor ormanı gübreliyor"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

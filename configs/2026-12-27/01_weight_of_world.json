@@ -1,0 +1,44 @@
+{
+ "id": "01_weight_of_world",
+ "src": "src/d8_collins.mp4",
+ "transcript": "src/d8_collins.json",
+ "start": 4.5,
+ "end": 32.6,
+ "hook": "DÜNYANIN YÜKÜ\nOMUZLARIMIZDAYDI",
+ "credit": "Michael Collins (Apollo 11) · Pad 39A · NASA · 16 Temmuz 2019 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 7.4,
+  "vol": 0.18,
+  "seed": 121
+ },
+ "tr": [
+  [
+   4.6,
+   10.7,
+   "Apollo 11 ise ciddi bir işti."
+  ],
+  [
+   10.8,
+   14.7,
+   "Mürettebat olarak dünyanın yükünü omuzlarımızda hissettik."
+  ],
+  [
+   14.8,
+   19.1,
+   "Dost ya da düşman, herkesin bize baktığını biliyorduk."
+  ],
+  [
+   19.2,
+   24.7,
+   "Elimizden gelenin en iyisini yapmak, en iyi halimizi göstermek istedik."
+  ],
+  [
+   24.8,
+   32.5,
+   "Bu çok çalışma gerektirdi; daha keyifli şeylere pek zaman kalmadı."
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

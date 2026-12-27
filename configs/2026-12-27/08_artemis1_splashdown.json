@@ -1,0 +1,43 @@
+{
+ "id": "08_artemis1_splashdown",
+ "src": "src/d8_a1splash.mp4",
+ "transcript": "src/d8_a1splash.json",
+ "start": 96.0,
+ "end": 130.0,
+ "hook": "25 GÜN SONRA\nOKYANUSA İNİŞ",
+ "credit": "Artemis I · NASA · 11 Aralık 2022 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "vol": 0.22,
+  "seed": 128
+ },
+ "tr": [
+  [
+   99.3,
+   106.7,
+   "Okyanusa iniş! Sükûnet Üssü'nden Taurus-Littrow'a, oradan Pasifik'in sakin sularına."
+  ],
+  [
+   106.7,
+   110.6,
+   "NASA'nın Ay yolculuğunun son bölümü kapanıyor."
+  ],
+  [
+   111.0,
+   113.4,
+   "Orion, Dünya'ya döndü."
+  ],
+  [
+   114.8,
+   121.9,
+   "Resmî olmayan iniş saati: Merkezi saatle 11:40:30."
+  ],
+  [
+   122.4,
+   129.8,
+   "Görev süresi: 25 gün, 10 saat, 54 dakika, 50 saniye."
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}

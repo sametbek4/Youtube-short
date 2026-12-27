@@ -1,0 +1,41 @@
+{
+ "id": "04_shadow_murder",
+ "src": "src/d8_hatchet.mp4",
+ "cuts": [
+  [
+   60,
+   74
+  ],
+  [
+   80,
+   100
+  ]
+ ],
+ "hook": "PERDEDEKİ GÖLGE:\nCİNAYET Mİ?",
+ "credit": "Ambrose's Little Hatchet · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 14.0,
+  "seed": 124
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Terzi Ambrose bir mankeni söküyor..."
+  ],
+  [
+   14.0,
+   19.8,
+   "Dışarıdakiler pencereden bakıyor"
+  ],
+  [
+   20.0,
+   33.7,
+   "Perdedeki gölgeler... cinayet sanılıyor!"
+  ]
+ ],
+ "batch": "2026-12-27",
+ "handle": "@KanalAdı"
+}
