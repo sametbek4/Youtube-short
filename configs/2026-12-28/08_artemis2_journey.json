@@ -1,0 +1,38 @@
+{
+ "id": "08_artemis2_journey",
+ "src": "src/d9_moments.mp4",
+ "start": 58.5,
+ "end": 102.5,
+ "hook": "AY'IN ETRAFINDA\n10 GÜN",
+ "credit": "Artemis II · NASA · 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 2.0,
+  "seed": 138
+ },
+ "tr": [
+  [
+   58.7,
+   68.3,
+   "Ay, Güneş'i örtüyor: Orion'dan tutulma"
+  ],
+  [
+   68.5,
+   80.3,
+   "Dört astronot, Dünya'dan 400.000 km'den fazla uzakta"
+  ],
+  [
+   80.5,
+   90.3,
+   "Eve dönüş: atmosfere giriş"
+  ],
+  [
+   90.5,
+   102.1,
+   "Paraşütler açıldı: Pasifik'e iniş"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

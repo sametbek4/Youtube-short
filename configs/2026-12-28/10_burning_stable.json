@@ -1,0 +1,33 @@
+{
+ "id": "10_burning_stable",
+ "src": "src/d9_stable_s.mp4",
+ "start": 0.0,
+ "end": 23.2,
+ "hook": "ALEVLERİN İÇİNDEN\nATLARI KURTARIYORLAR",
+ "credit": "The Burning Stable · Edison · 1896 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 1.0,
+  "seed": 140
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "1896: alevler içindeki bir ahır"
+  ],
+  [
+   8.0,
+   15.8,
+   "İtfaiyeciler ve seyisler atları dışarı çıkarıyor"
+  ],
+  [
+   16.0,
+   22.9,
+   "Yanan bir araba da çekiliyor (yavaşlatıldı)"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

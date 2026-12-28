@@ -1,0 +1,38 @@
+{
+ "id": "09_chutes_1903",
+ "src": "src/d9_chutes.mp4",
+ "start": 13.0,
+ "end": 57.0,
+ "hook": "1903'ÜN\nDEV SU KAYDIRAĞI",
+ "credit": "Shooting the Chutes, Luna Park · Biograph · 1903 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 6.0,
+  "seed": 139
+ },
+ "tr": [
+  [
+   13.2,
+   22.8,
+   "1903, Coney Island: Luna Park'ın 'Shoot the Chutes'u"
+  ],
+  [
+   23.0,
+   34.8,
+   "Tekneler dik rampadan aşağı kayıyor..."
+  ],
+  [
+   35.0,
+   45.8,
+   "...ve havuza dev bir sıçramayla iniyor!"
+  ],
+  [
+   46.0,
+   56.6,
+   "Emniyet kemeri yok, can yeleği yok!"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

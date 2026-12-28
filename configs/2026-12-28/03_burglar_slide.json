@@ -1,0 +1,50 @@
+{
+ "id": "03_burglar_slide",
+ "src": "src/d9_burglar.mp4",
+ "cuts": [
+  [
+   111,
+   118
+  ],
+  [
+   158,
+   189
+  ],
+  [
+   284,
+   290
+  ]
+ ],
+ "hook": "HIRSIZIN\nÇAMAŞIR İPİ KAÇIŞI",
+ "credit": "The Burglar's Slide for Life · Edison · 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 7.0,
+  "seed": 133
+ },
+ "tr": [
+  [
+   0.2,
+   6.8,
+   "Buharlı banyoda saklanan hırsız yakalanmak üzere!"
+  ],
+  [
+   7.0,
+   20.8,
+   "Pencereden kaçış: çamaşır ipine tutunuyor..."
+  ],
+  [
+   21.0,
+   37.8,
+   "...ve ipte kayarak kaçıyor!"
+  ],
+  [
+   38.0,
+   43.7,
+   "Ama aşağıda bir köpek onu bekliyor!"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

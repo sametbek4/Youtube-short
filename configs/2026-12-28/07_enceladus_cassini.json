@@ -1,0 +1,44 @@
+{
+ "id": "07_enceladus_cassini",
+ "src": "src/d9_cirs.mp4",
+ "cuts": [
+  [
+   186,
+   200
+  ],
+  [
+   212,
+   224
+  ],
+  [
+   362,
+   372
+  ]
+ ],
+ "hook": "BUZUN ALTINDA\nBİR OKYANUS",
+ "credit": "Cassini · NASA Goddard · 2017 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 137
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "Satürn'ün uydusu Enceladus'un güneyinden fışkıran su jetleri"
+  ],
+  [
+   14.0,
+   25.8,
+   "Buz kabuğunun altında küresel bir okyanus var"
+  ],
+  [
+   26.0,
+   35.7,
+   "2017: Cassini, Satürn'e dalarak görevini tamamladı"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

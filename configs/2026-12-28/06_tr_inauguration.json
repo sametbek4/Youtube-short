@@ -1,0 +1,41 @@
+{
+ "id": "06_tr_inauguration",
+ "src": "src/d9_tr1905.mp4",
+ "cuts": [
+  [
+   15,
+   40
+  ],
+  [
+   182,
+   200
+  ]
+ ],
+ "hook": "4 MART 1905:\nROOSEVELT YEMİN EDİYOR",
+ "credit": "TR's Inauguration, 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 25.0,
+  "seed": 136
+ },
+ "tr": [
+  [
+   0.2,
+   12.8,
+   "4 Mart 1905: ABD Kongre Binası önünde dev kalabalık"
+  ],
+  [
+   13.0,
+   24.8,
+   "Theodore Roosevelt ikinci dönem için yemin ediyor"
+  ],
+  [
+   25.0,
+   42.7,
+   "Ardından Washington sokaklarında tören geçişi"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

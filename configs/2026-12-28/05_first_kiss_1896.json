@@ -1,0 +1,32 @@
+{
+ "id": "05_first_kiss_1896",
+ "src": "src/d9_kiss_s.mp4",
+ "start": 0.0,
+ "end": 18.7,
+ "hook": "SİNEMA TARİHİNİN\nİLK ÖPÜCÜKLERİNDEN",
+ "credit": "The May Irwin Kiss · Edison · 1896 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 135
+ },
+ "tr": [
+  [
+   0.2,
+   6.8,
+   "1896: Edison'un 'May Irwin Öpücüğü'"
+  ],
+  [
+   7.0,
+   12.8,
+   "Filme alınan ilk öpücük sahnelerinden biri"
+  ],
+  [
+   13.0,
+   18.4,
+   "O dönemde büyük tartışma yarattı! (yavaşlatıldı)"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

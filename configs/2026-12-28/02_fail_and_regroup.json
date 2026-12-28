@@ -1,0 +1,49 @@
+{
+ "id": "02_fail_and_regroup",
+ "src": "src/d9_wiseman.mp4",
+ "transcript": "src/d9_wiseman.json",
+ "start": 92.9,
+ "end": 127.8,
+ "hook": "BAŞARININ TEK\nBİR SIRRI YOK",
+ "credit": "Reid Wiseman · Artemis II komutanı · NASA · 2026 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 23.2,
+  "vol": 0.18,
+  "seed": 132
+ },
+ "tr": [
+  [
+   93.0,
+   98.4,
+   "Hedeflediği bir şeyi başaran kimse bunu tek bir şey sayesinde yapmaz."
+  ],
+  [
+   98.4,
+   104.0,
+   "Hepsinin birleşimidir: ailemin beni yetiştirişi, kardeşimle bağımız,"
+  ],
+  [
+   104.0,
+   110.9,
+   "arkadaşlarım, bandoda çalmak, üniversite, kendi yolumu çizmek,"
+  ],
+  [
+   110.9,
+   116.4,
+   "tek başına yaşamayı öğrenmek, yol boyunca bana akıl verenler..."
+  ],
+  [
+   116.4,
+   123.1,
+   "ama bir de deneme özgürlüğü: arada bir başarısız olmak, toparlanmak ve devam etmek."
+  ],
+  [
+   123.1,
+   127.6,
+   "Sonunda hepsi bir araya gelip seni bulunduğun yere getirir."
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

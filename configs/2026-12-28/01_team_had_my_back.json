@@ -1,0 +1,44 @@
+{
+ "id": "01_team_had_my_back",
+ "src": "src/d9_x59c.mp4",
+ "transcript": "src/d9_x59c.json",
+ "start": 0.0,
+ "end": 37.7,
+ "hook": "\"EKİBİN ARKAMDA\nOLDUĞUNU BİLİYORDUM\"",
+ "credit": "X-59 ekibi · NASA · 2025 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 21.1,
+  "vol": 0.18,
+  "seed": 131
+ },
+ "tr": [
+  [
+   0.0,
+   6.7,
+   "Büyük gün geldiğinde hiçbir şeyden endişe etmedim, çünkü ekibin arkamda olduğunu biliyordum."
+  ],
+  [
+   7.3,
+   12.0,
+   "X-59'da emeği geçen hepimiz için muazzam bir başarı."
+  ],
+  [
+   12.5,
+   20.9,
+   "Yaptığımız iş ticari havacılığı etkileyecek, hava yolculuğunda devrim yapabilir."
+  ],
+  [
+   21.1,
+   27.3,
+   "Bir zamanlar yapılamaz denilen bir fikri kanıtlamak... çok heyecan verici."
+  ],
+  [
+   27.3,
+   37.6,
+   "16 yaşında test pilotu olmak isterken bir gün ilk uçuş yapacağımı, hem de bir X uçağıyla, hiç tahmin etmezdim."
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}

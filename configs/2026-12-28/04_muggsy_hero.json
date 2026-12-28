@@ -1,0 +1,38 @@
+{
+ "id": "04_muggsy_hero",
+ "src": "src/d9_muggsy.mp4",
+ "start": 517.0,
+ "end": 561.0,
+ "hook": "MAHALLENİN\nYENİ KAHRAMANI",
+ "credit": "Muggsy Becomes a Hero · Biograph · 1910 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 2.0,
+  "seed": 134
+ },
+ "tr": [
+  [
+   517.2,
+   526.8,
+   "Muggsy, iki kız kardeşi tehlikeli bir mahallede eve götürüyor"
+  ],
+  [
+   527.0,
+   538.8,
+   "İki serseri saldırıyor!"
+  ],
+  [
+   539.0,
+   550.8,
+   "Muggsy ikisini de tek başına pataklıyor"
+  ],
+  [
+   551.0,
+   560.6,
+   "...ve kasabanın kahramanı oluyor"
+  ]
+ ],
+ "batch": "2026-12-28",
+ "handle": "@KanalAdı"
+}
