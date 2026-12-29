@@ -1,0 +1,38 @@
+{
+ "id": "05_mckinley_oath",
+ "src": "src/e1_mckinley.mp4",
+ "start": 16.0,
+ "end": 53.5,
+ "hook": "4 MART 1901:\nMCKINLEY YEMİN EDİYOR",
+ "credit": "President McKinley Taking the Oath · Edison · 1901 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 20.0,
+  "seed": 145
+ },
+ "tr": [
+  [
+   16.2,
+   25.8,
+   "4 Mart 1901: ABD Kongre Binası'nın basamakları"
+  ],
+  [
+   26.0,
+   35.8,
+   "Davetliler ve izleyiciler yerlerini alıyor"
+  ],
+  [
+   36.0,
+   45.8,
+   "Başkan William McKinley ikinci dönemi için yemin ediyor"
+  ],
+  [
+   46.0,
+   53.2,
+   "Bu, kameraya alınan ilk başkanlık yeminlerinden biri"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

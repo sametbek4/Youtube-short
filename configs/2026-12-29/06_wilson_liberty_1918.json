@@ -1,0 +1,41 @@
+{
+ "id": "06_wilson_liberty_1918",
+ "src": "src/e1_wilson.mp4",
+ "cuts": [
+  [
+   20,
+   52
+  ],
+  [
+   80,
+   92
+  ]
+ ],
+ "hook": "1918: SAVAŞ İÇİN\nDEV BAĞIŞ KAMPANYASI",
+ "credit": "President Wilson Arrives in New York · Hearst-Pathé · 1918 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 32.0,
+  "seed": 146
+ },
+ "tr": [
+  [
+   0.2,
+   15.8,
+   "27 Eylül 1918: Başkan Woodrow Wilson New York'a geliyor"
+  ],
+  [
+   16.0,
+   31.8,
+   "Amaç: savaş için 'Özgürlük Tahvili' kampanyasını başlatmak"
+  ],
+  [
+   32.0,
+   43.7,
+   "Beşinci Cadde'de dev geçit töreni"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

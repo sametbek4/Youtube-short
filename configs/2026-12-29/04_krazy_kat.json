@@ -1,0 +1,38 @@
+{
+ "id": "04_krazy_kat",
+ "src": "src/e1_krazy.mp4",
+ "start": 58.0,
+ "end": 102.0,
+ "hook": "110 YILLIK\nÇİZGİ FİLM",
+ "credit": "Krazy Kat, Bugologist · George Herriman · 1916 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 5.0,
+  "seed": 144
+ },
+ "tr": [
+  [
+   58.2,
+   62.8,
+   "1916: Krazy Kat ve fare Ignatz ormanda"
+  ],
+  [
+   63.0,
+   73.8,
+   "'Bak Ignatz, uyuyan bir arı!' — 'Ölü arı demek istedin.'"
+  ],
+  [
+   74.0,
+   89.8,
+   "'Üşümüş olmalı.' Krazy arıyı şapkasının altına koyuyor"
+  ],
+  [
+   90.0,
+   101.6,
+   "'Ah, mutlu oldu, içeride...' Peki ya sonra?"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

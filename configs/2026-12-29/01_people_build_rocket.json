@@ -1,0 +1,53 @@
+{
+ "id": "01_people_build_rocket",
+ "src": "src/e1_conf15.mp4",
+ "transcript": "src/e1_conf15.json",
+ "start": 255.4,
+ "end": 296.2,
+ "hook": "ROKETİMİ ONLAR\nYAPSIN İSTERİM",
+ "credit": "Reid Wiseman · Artemis II komutanı · NASA · 24 Eylül 2025 · Kamu malı",
+ "replace": {
+  "leave": "live",
+  "all": "awe"
+ },
+ "music": {
+  "style": "epic",
+  "drop_at": 25.2,
+  "vol": 0.18,
+  "seed": 141
+ },
+ "tr": [
+  [
+   255.6,
+   262.9,
+   "Gezdiğimiz yerlerde gördüğümüz ikinci şey, bizim için en önemlisi: bu şeyi yapan insanlar."
+  ],
+  [
+   262.9,
+   271.2,
+   "Montaj binasına girip o genç kadın ve erkekleri görünce: roketini yapmasını isteyeceğin insanlar bunlar."
+  ],
+  [
+   271.2,
+   280.1,
+   "Akıl almaz yüksekliklere ip ile tırmanıp hayatlarını riske atıyorlar, her gün sakin bir özgüvenle."
+  ],
+  [
+   280.6,
+   284.6,
+   "Hayranlık duyduğun insanlar onlar. Güvenli değilse işi durdurma cesaretleri var."
+  ],
+  [
+   284.6,
+   292.2,
+   "Utah'ta çocuklar gibi heyecanlanınca bizi bile susturdular: 'Kritik bir kaldırma var.'"
+  ],
+  [
+   292.3,
+   296.0,
+   "Doğru olanı yapma cesaretleri var."
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

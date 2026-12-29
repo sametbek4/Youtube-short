@@ -1,0 +1,37 @@
+{
+ "id": "07_orion_approach_moon",
+ "src": "src/e1_earthset_fast.mp4",
+ "start": 0.0,
+ "end": 40.0,
+ "hook": "ORION AY'A\nYAKLAŞIYOR",
+ "credit": "Artemis I · Orion kamerası · NASA · 21 Kasım 2022 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 147
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "Artemis I, 21 Kasım 2022: Orion Ay'a yaklaşıyor"
+  ],
+  [
+   10.0,
+   19.8,
+   "Sağdaki Ay giderek büyüyor"
+  ],
+  [
+   20.0,
+   29.8,
+   "Alttaki minik mavi nokta: Dünya"
+  ],
+  [
+   30.0,
+   39.6,
+   "Yaklaşık 17 dakika, 25 kat hızlandırıldı"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

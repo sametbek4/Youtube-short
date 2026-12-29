@@ -1,0 +1,50 @@
+{
+ "id": "08_sls_rollout",
+ "src": "src/e1_rollout.mp4",
+ "cuts": [
+  [
+   42,
+   47
+  ],
+  [
+   133,
+   146
+  ],
+  [
+   154,
+   180
+  ]
+ ],
+ "hook": "AY ROKETİ\nRAMPAYA ÇIKIYOR",
+ "credit": "Artemis I · Kennedy Uzay Merkezi · NASA · 16 Ağustos 2022 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 18.0,
+  "seed": 148
+ },
+ "tr": [
+  [
+   0.2,
+   4.8,
+   "Gece, Kennedy Uzay Merkezi"
+  ],
+  [
+   5.0,
+   17.8,
+   "Dev SLS roketi montaj binasından çıkıyor"
+  ],
+  [
+   18.0,
+   31.8,
+   "Paletli taşıyıcı onu saatte yaklaşık 1,5 km hızla rampaya götürüyor"
+  ],
+  [
+   32.0,
+   43.7,
+   "98 metrelik roket ilk uçuşuna hazırlanıyor"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

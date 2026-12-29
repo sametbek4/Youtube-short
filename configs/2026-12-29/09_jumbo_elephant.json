@@ -1,0 +1,38 @@
+{
+ "id": "09_jumbo_elephant",
+ "src": "src/e1_jumbo.mp4",
+ "start": 89.0,
+ "end": 133.0,
+ "hook": "FIÇI ÜSTÜNDE\nDENGE KURAN FİL",
+ "credit": "Jumbo, the Trained Elephant · Commonwealth Pictures · ~1919 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 7.0,
+  "seed": 149
+ },
+ "tr": [
+  [
+   89.2,
+   95.8,
+   "1919 civarı: eğitimli fil Jumbo sahnede"
+  ],
+  [
+   96.0,
+   110.8,
+   "Dört ayağıyla küçük bir fıçının üstünde!"
+  ],
+  [
+   111.0,
+   121.8,
+   "Köpek de gösteriye katılıyor"
+  ],
+  [
+   122.0,
+   132.6,
+   "Şimdi tabureye oturma zamanı"
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}

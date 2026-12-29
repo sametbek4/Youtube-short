@@ -1,0 +1,51 @@
+{
+ "id": "02_no_words_needed",
+ "src": "src/e1_conf15.mp4",
+ "transcript": "src/e1_conf15.json",
+ "start": 305.3,
+ "end": 343.8,
+ "hook": "KONUŞMADAN\nANLAŞAN EKİP",
+ "credit": "Reid Wiseman · Artemis II komutanı · NASA · 24 Eylül 2025 · Kamu malı",
+ "override": [
+  {
+   "start": 327.29,
+   "end": 343.69,
+   "text": "IMU 3 failed. And our instructor behind us was like, IMU 2. It's IMU 2. And Victor turns around and goes, I knew what he meant. It was IMU 2. And I was like, it is so great. You know, we just, we don't even have to talk. We know exactly what we're all thinking. So this crew cohesion, we're at the point now where we are ready to go fly."
+  }
+ ],
+ "music": {
+  "style": "epic",
+  "drop_at": 22.7,
+  "vol": 0.18,
+  "seed": 142
+ },
+ "tr": [
+  [
+   305.4,
+   318.8,
+   "Dördümüz arasında ve liderlerimizle muazzam bir güven kurduk. Bu kurumun parçası olmaktan gurur duyuyoruz."
+  ],
+  [
+   318.8,
+   327.2,
+   "Dün simülasyonda bir arıza yaşadık; arızayı okudum ama bir numarayı yanlış söyledim:"
+  ],
+  [
+   327.3,
+   332.0,
+   "'IMU 3 arızalı.' Eğitmen arkadan: 'IMU 2, IMU 2.'"
+  ],
+  [
+   332.1,
+   335.5,
+   "Victor dönüp dedi ki: 'Ne demek istediğini anladım, IMU 2.'"
+  ],
+  [
+   335.5,
+   343.7,
+   "Konuşmamıza bile gerek yok; herkesin ne düşündüğünü biliyoruz. Uçmaya hazırız."
+  ]
+ ],
+ "batch": "2026-12-29",
+ "handle": "@KanalAdı"
+}
