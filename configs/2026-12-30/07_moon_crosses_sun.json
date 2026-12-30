@@ -1,0 +1,46 @@
+{
+ "id": "07_moon_crosses_sun",
+ "src": "src/e2_sdo.mp4",
+ "cuts": [
+  [
+   0,
+   12
+  ],
+  [
+   13,
+   42
+  ]
+ ],
+ "hook": "UZAYDAN\nKISMİ TUTULMA",
+ "credit": "SDO uydusu · NASA Goddard · 30 Ocak 2014 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 12.0,
+  "seed": 157
+ },
+ "tr": [
+  [
+   0.2,
+   11.8,
+   "30 Ocak 2014: Ay, SDO uydusuyla Güneş'in arasından geçiyor"
+  ],
+  [
+   12.0,
+   22.8,
+   "Uzaydan görülen bir kısmi tutulma"
+  ],
+  [
+   23.0,
+   32.8,
+   "İki farklı dalga boyunda aynı an"
+  ],
+  [
+   33.0,
+   40.7,
+   "(Görüntü hızlandırıldı)"
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

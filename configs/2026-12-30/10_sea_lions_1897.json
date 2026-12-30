@@ -1,0 +1,32 @@
+{
+ "id": "10_sea_lions_1897",
+ "src": "src/e2_sealions.mp4",
+ "start": 37.0,
+ "end": 75.0,
+ "hook": "1897'DE\nDENİZ ASLANLARI",
+ "credit": "The Sea Lions' Home · Edison · 1897 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 160
+ },
+ "tr": [
+  [
+   37.2,
+   49.8,
+   "1897: San Francisco'daki ünlü Seal Rocks"
+  ],
+  [
+   50.0,
+   62.8,
+   "Doğal ortamlarında deniz aslanları kayalarda"
+  ],
+  [
+   63.0,
+   74.6,
+   "Dalgalar kayalara çarpıyor: 129 yıl önceki doğa"
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

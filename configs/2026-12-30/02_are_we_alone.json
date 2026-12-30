@@ -1,0 +1,49 @@
+{
+ "id": "02_are_we_alone",
+ "src": "src/e1_conf15.mp4",
+ "transcript": "src/e1_conf15.json",
+ "start": 828.3,
+ "end": 867.0,
+ "hook": "\"YALNIZ MIYIZ?\"",
+ "credit": "Christina Koch · Artemis II · NASA · 24 Eylül 2025 · Kamu malı",
+ "replace": {
+  "Oriental": "Orientale"
+ },
+ "override": [
+  {
+   "start": 840.4,
+   "end": 845.7,
+   "text": "Basin. It is this gem of a basin that basically is like the archetype, the"
+  }
+ ],
+ "music": {
+  "style": "epic",
+  "drop_at": 23.4,
+  "vol": 0.18,
+  "seed": 152
+ },
+ "tr": [
+  [
+   828.4,
+   836.6,
+   "Jeologlarımız gözlerimizin Ay'a bakacağı için çok heyecanlı; gözlemleri bilime dönüştürmeyi çalıştık."
+  ],
+  [
+   836.6,
+   850.9,
+   "Ay'da muazzam havzalar var; örneğin Orientale Havzası, Güneş sisteminin oluşumunu anlatan bir 'Büyük Kanyon' gibi."
+  ],
+  [
+   851.7,
+   859.2,
+   "Bütün bunlar neye varıyor? Çağımızın en büyük sorularına: Yalnız mıyız?"
+  ],
+  [
+   859.2,
+   866.8,
+   "Bunu ileride Mars'a giderek yanıtlayabiliriz; bu görev, yanıtı insanlığa getirmenin ilk adımı olabilir."
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

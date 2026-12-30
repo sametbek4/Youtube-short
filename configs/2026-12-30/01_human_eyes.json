@@ -1,0 +1,39 @@
+{
+ "id": "01_human_eyes",
+ "src": "src/e1_conf15.mp4",
+ "transcript": "src/e1_conf15.json",
+ "start": 797.0,
+ "end": 828.3,
+ "hook": "İNSAN GÖZÜ HİÇ\nGÖRMEDİ",
+ "credit": "Christina Koch · Artemis II · NASA · 24 Eylül 2025 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 22.0,
+  "vol": 0.18,
+  "seed": 151
+ },
+ "tr": [
+  [
+   797.2,
+   809.0,
+   "Ay'a en yakın geçişimizde üç saatin tamamını Ay yüzeyini gözlemeye ayırıyoruz."
+  ],
+  [
+   809.0,
+   819.0,
+   "Fırlatma saatine bağlı olarak, umarız uzak yüz aydınlık olur;"
+  ],
+  [
+   819.0,
+   823.7,
+   "o zaman Ay'ın hiçbir insan gözünün görmediği yerlerini görebiliriz."
+  ],
+  [
+   823.7,
+   828.2,
+   "İnanın ya da inanmayın, insan gözü en iyi bilimsel araçlardan biridir."
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

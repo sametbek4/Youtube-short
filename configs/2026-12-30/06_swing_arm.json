@@ -1,0 +1,43 @@
+{
+ "id": "06_swing_arm",
+ "src": "src/e2_a11seg.mp4",
+ "transcript": "src/e2_a11seg.json",
+ "start": 100.5,
+ "end": 138.3,
+ "hook": "KALKIŞA 50 DAKİKA:\nKOL ÇEKİLİYOR",
+ "credit": "Apollo 11 · NASA anlatımı · 16 Temmuz 1969 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "vol": 0.2,
+  "seed": 156
+ },
+ "tr": [
+  [
+   100.7,
+   110.5,
+   "Yaklaşık 30 saniye içinde kapsüle bağlı dev kol yaklaşık 1,5 metre geri çekilecek."
+  ],
+  [
+   110.8,
+   115.8,
+   "Astronotları uyarıyoruz, çünkü kol çekilirken hafif bir sarsıntı olur."
+  ],
+  [
+   116.2,
+   125.6,
+   "Geri sayımın 5. dakikasına kadar orada kalıp sonra tamamen çekilecek."
+  ],
+  [
+   126.1,
+   131.4,
+   "Beş saniye kaldı... Kol geri geliyor."
+  ],
+  [
+   131.4,
+   138.2,
+   "Kol kapsülden ayrıldı. Geri sayım sorunsuz ilerliyor."
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

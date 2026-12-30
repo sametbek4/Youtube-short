@@ -1,0 +1,38 @@
+{
+ "id": "04_terrible_teddy",
+ "src": "src/e2_teddy.mp4",
+ "start": 17.0,
+ "end": 61.0,
+ "hook": "1901'İN SİYASİ\nPARODİSİ",
+ "credit": "Terrible Teddy, the Grizzly King · Edison · 1901 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.0,
+  "seed": 154
+ },
+ "tr": [
+  [
+   17.2,
+   27.8,
+   "1901: Theodore Roosevelt'in avcılığıyla dalga geçen bir parodi"
+  ],
+  [
+   28.0,
+   38.8,
+   "'Teddy' ağaçta 'aslanı' buluyor... ateş!"
+  ],
+  [
+   39.0,
+   50.8,
+   "Fotoğrafçısı ve basın sözcüsü hemen yanında (tabelalara bakın!)"
+  ],
+  [
+   51.0,
+   60.6,
+   "Av bitti, basın her şeyi kaydetti!"
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

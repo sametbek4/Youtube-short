@@ -1,0 +1,38 @@
+{
+ "id": "05_lbj_apollo11",
+ "src": "src/e2_a11.mp4",
+ "start": 268.0,
+ "end": 312.0,
+ "hook": "APOLLO 11'İ İZLEYEN\nESKİ BAŞKAN",
+ "credit": "Apollo 11 kalkışı · NASA · 16 Temmuz 1969 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 2.0,
+  "seed": 155
+ },
+ "tr": [
+  [
+   268.2,
+   279.8,
+   "16 Temmuz 1969, Kennedy Uzay Merkezi"
+  ],
+  [
+   280.0,
+   291.8,
+   "İzleyiciler arasında eski ABD Başkanı Lyndon B. Johnson"
+  ],
+  [
+   292.0,
+   301.8,
+   "Ay programı onun başkanlığı döneminde de sürdü"
+  ],
+  [
+   302.0,
+   311.6,
+   "Birkaç saat sonra Apollo 11 Ay'a doğru yola çıkacak"
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "08_iss_blue_planet",
+ "src": "src/e2_iss.mp4",
+ "start": 1625.0,
+ "end": 1669.0,
+ "hook": "SANİYEDE 7,7 KM:\nİSTASYONDAN DÜNYA",
+ "credit": "Uluslararası Uzay İstasyonu · NASA · 2019 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "seed": 158
+ },
+ "tr": [
+  [
+   1625.2,
+   1635.8,
+   "Uluslararası Uzay İstasyonu'ndan Dünya"
+  ],
+  [
+   1636.0,
+   1646.8,
+   "İstasyon saniyede yaklaşık 7,7 km hızla ilerliyor"
+  ],
+  [
+   1647.0,
+   1657.8,
+   "Yükseklik: yaklaşık 400 km"
+  ],
+  [
+   1658.0,
+   1668.6,
+   "Dünya'nın çevresini yaklaşık 90 dakikada dolaşıyor"
+  ]
+ ],
+ "batch": "2026-12-30",
+ "handle": "@KanalAdı"
+}
