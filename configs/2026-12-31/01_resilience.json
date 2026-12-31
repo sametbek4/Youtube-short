@@ -1,0 +1,47 @@
+{
+ "id": "01_resilience",
+ "src": "src/f_resil.mp4",
+ "transcript": "src/f_resil.json",
+ "start": 49.2,
+ "end": 86.0,
+ "hook": "İNSAN RUHU\nDAYANIKLIDIR",
+ "credit": "ISS Expedition 64 ekibi · NASA · Aralık 2020 · Kamu malı",
+ "replace": {
+  "tall": "to all"
+ },
+ "music": {
+  "style": "epic",
+  "drop_at": 22.0,
+  "vol": 0.18,
+  "seed": 161
+ },
+ "tr": [
+  [
+   49.4,
+   54.8,
+   "'Resilience' (Dayanıklılık): 2020'yi anlatmak için bundan uygun bir isim olamazdı."
+  ],
+  [
+   55.3,
+   59.5,
+   "İnsan ruhunun dayanıklılığı, bu özel dönemde gerçekten kutlayabileceğimiz bir şey."
+  ],
+  [
+   61.9,
+   69.5,
+   "Tatilleri sevdiklerimizden uzakta geçirirken gezegenimize bakıyor, ne kadar bağlı olduğumuzu görüyoruz."
+  ],
+  [
+   71.3,
+   81.0,
+   "Takvimi yenilenmiş bir umutla yeni yıla çevirmeden önce sizin de kutlama fırsatı bulmanızı umuyoruz."
+  ],
+  [
+   82.2,
+   85.9,
+   "Herkese mutlu tatiller ve mutlu yıllar!"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

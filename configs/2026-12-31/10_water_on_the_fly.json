@@ -1,0 +1,46 @@
+{
+ "id": "10_water_on_the_fly",
+ "src": "src/f_express.mp4",
+ "cuts": [
+  [
+   16,
+   21
+  ],
+  [
+   50,
+   86
+  ]
+ ],
+ "hook": "TREN DURMADAN\nSU ALIYOR!",
+ "credit": "Empire State Express · Edison · 1905 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 22.0,
+  "seed": 170
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "1905: ünlü Empire State Express treni geliyor..."
+  ],
+  [
+   10.0,
+   21.8,
+   "Rayların arasında uzun bir su oluğu var"
+  ],
+  [
+   22.0,
+   32.8,
+   "Lokomotif hiç durmadan oluktan su kepçeliyor!"
+  ],
+  [
+   33.0,
+   40.7,
+   "(Buharlı trenlerin 121 yıllık hilesi)"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

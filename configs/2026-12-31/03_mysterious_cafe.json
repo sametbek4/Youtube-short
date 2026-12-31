@@ -1,0 +1,38 @@
+{
+ "id": "03_mysterious_cafe",
+ "src": "src/f_cafe.mp4",
+ "start": 14.0,
+ "end": 58.0,
+ "hook": "YERÇEKİMİ OLMAYAN\nLOKANTA!",
+ "credit": "The Mysterious Cafe · Edison · 1901 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.0,
+  "seed": 163
+ },
+ "tr": [
+  [
+   14.2,
+   24.8,
+   "1901: bir çift yemek yemek için lokantaya giriyor..."
+  ],
+  [
+   25.0,
+   35.8,
+   "...ama burada yerçekimi kuralları tersine işliyor!"
+  ],
+  [
+   36.0,
+   46.8,
+   "Sandalyeler, masa, insanlar: herkes uçuşuyor"
+  ],
+  [
+   47.0,
+   57.7,
+   "(125 yıl önceki bir kamera hilesi!)"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

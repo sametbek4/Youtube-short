@@ -1,0 +1,39 @@
+{
+ "id": "06_new_year_iss",
+ "src": "src/f_newyear.mp4",
+ "transcript": "src/f_newyear.json",
+ "start": 9.0,
+ "end": 47.6,
+ "hook": "UZAYDA\nYENİ YIL!",
+ "credit": "ISS Expedition 75 · NASA · Aralık 2026 · Kamu malı",
+ "music": {
+  "style": "ambient",
+  "drop_at": 20.0,
+  "vol": 0.18,
+  "seed": 166
+ },
+ "tr": [
+  [
+   9.1,
+   15.9,
+   "Uluslararası Uzay İstasyonu'ndan yeni bir bölümle karşınızdayız..."
+  ],
+  [
+   15.9,
+   25.8,
+   "...doğaçlama yeni yıl röportajları! İlk soru sana Josh: yeni yıl için planların ne?"
+  ],
+  [
+   29.1,
+   41.4,
+   "2027 planım: burada iyi bir görev geçirmek, istasyonu sağlıklı tutmak, ekiple her şeyin yolunda gitmesi..."
+  ],
+  [
+   41.4,
+   47.3,
+   "...ve tabii sonunda Dünya'ya güvenle dönmek. Yeni yıl kararım bu olsun."
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

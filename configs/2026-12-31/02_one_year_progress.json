@@ -1,0 +1,42 @@
+{
+ "id": "02_one_year_progress",
+ "src": "src/f_newyear.mp4",
+ "transcript": "src/f_newyear.json",
+ "start": 95.2,
+ "end": 131.4,
+ "hook": "BİR YILDA NE KADAR\nİLERLEYEBİLİRİZ?",
+ "credit": "Jessica Watkins · ISS Expedition 75 · NASA · Aralık 2026 · Kamu malı",
+ "replace": {
+  "Madden": "Menon"
+ },
+ "music": {
+  "style": "epic",
+  "drop_at": 17.0,
+  "vol": 0.18,
+  "seed": 162
+ },
+ "tr": [
+  [
+   95.4,
+   101.3,
+   "Zor bir soru, Dr. Menon. Ama bence uzayın bana kattığı şeylerden biri..."
+  ],
+  [
+   101.3,
+   111.8,
+   "...burada olmanın verdiği bakış açısı: tek bir yılda ne kadar ilerleyebileceğimiz."
+  ],
+  [
+   112.6,
+   122.4,
+   "İstasyon ne kadar yol aldı; içeride ve dışarıda ne kadar araştırma, bilim ve bakım yaptık..."
+  ],
+  [
+   122.4,
+   131.2,
+   "...ve istasyonun yörüngedeki tüm yılları, bana gelecek yıl için umut, cesaret ve heyecan veriyor."
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

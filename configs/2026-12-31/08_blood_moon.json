@@ -1,0 +1,46 @@
+{
+ "id": "08_blood_moon",
+ "src": "src/f_eclbroll.mp4",
+ "cuts": [
+  [
+   3,
+   16
+  ],
+  [
+   62,
+   93
+  ]
+ ],
+ "hook": "AY KIZILA\nDÖNÜYOR",
+ "credit": "Tam Ay tutulması · NASA/Eric Bordelon · 3 Mart 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "drop_at": 13.0,
+  "seed": 168
+ },
+ "tr": [
+  [
+   0.2,
+   12.8,
+   "3 Mart 2026, New Orleans: Dünya'nın gölgesi Ay'ın üzerine kayıyor"
+  ],
+  [
+   13.0,
+   24.8,
+   "Dünya, Güneş ile Ay'ın tam arasına giriyor"
+  ],
+  [
+   25.0,
+   34.8,
+   "Güneş ışığı Dünya atmosferinden süzülerek Ay'a ulaşıyor..."
+  ],
+  [
+   35.0,
+   43.7,
+   "...ve Ay kızıl-turuncuya dönüyor!"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

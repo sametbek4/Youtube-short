@@ -1,0 +1,54 @@
+{
+ "id": "04_policy_pie",
+ "src": "src/f_pie.mp4",
+ "cuts": [
+  [
+   347,
+   358
+  ],
+  [
+   369,
+   372
+  ],
+  [
+   379,
+   387
+  ],
+  [
+   399,
+   421
+  ]
+ ],
+ "hook": "KAPTANIN TURTASINDA\nSÜRPRİZ VAR!",
+ "credit": "Policy and Pie · International Film Service · 1918 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 22.0,
+  "seed": 164
+ },
+ "tr": [
+  [
+   0.2,
+   10.8,
+   "1918: Kaptan'ın karısı ona teşekkür için turta yaptı... ama yaramaz kardeşlerin bir planı var!"
+  ],
+  [
+   11.0,
+   21.8,
+   "\"Turta açılınca...\" \"Afiyet olsun!\""
+  ],
+  [
+   22.0,
+   32.8,
+   "Turtadan kurbağalar fırlıyor!"
+  ],
+  [
+   33.0,
+   43.7,
+   "Kaptan, karısının onu zehirlemeye çalıştığını sanıyor!"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

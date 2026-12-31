@@ -1,0 +1,38 @@
+{
+ "id": "09_trick_bears",
+ "src": "src/f_bears.mp4",
+ "start": 20.5,
+ "end": 63.0,
+ "hook": "1899'DA\nGÖSTERİ AYILARI",
+ "credit": "Trick Bears · Edison · 1899 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.0,
+  "seed": 169
+ },
+ "tr": [
+  [
+   20.7,
+   31.2,
+   "1899: sandalyede oturan ayılar!"
+  ],
+  [
+   31.4,
+   41.8,
+   "Arka ayakları üzerinde duruyor, şapka ve atkı takıyorlar"
+  ],
+  [
+   42.0,
+   52.8,
+   "Süpürgeleri kılıç ya da tüfek gibi taşıyıp hep birlikte yürüyorlar"
+  ],
+  [
+   53.0,
+   62.7,
+   "(127 yıl önce kameraya alınmış bir gösteri)"
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}

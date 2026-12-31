@@ -1,0 +1,39 @@
+{
+ "id": "05_355_days",
+ "src": "src/f_vandehei.mp4",
+ "transcript": "src/f_vandehei.json",
+ "start": 74.6,
+ "end": 109.5,
+ "hook": "355 GÜN\nARALIKSIZ UZAYDA",
+ "credit": "Mark Vande Hei · NASA · 2022 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 20.0,
+  "vol": 0.18,
+  "seed": 165
+ },
+ "tr": [
+  [
+   74.9,
+   78.9,
+   "Bunu kendime mal edeceğim bir rekor olarak görmüyorum; bu uzay programımızın rekoru."
+  ],
+  [
+   79.2,
+   87.6,
+   "İnsanlık için bir adım daha. Uzun sürmesini de beklemiyorum; sürekli daha büyük işler yapıyoruz."
+  ],
+  [
+   96.1,
+   101.1,
+   "Astronot olmanın harika olacağını hep düşünürdüm; gerçek bir ihtimal olacağını hiç düşünmemiştim."
+  ],
+  [
+   101.3,
+   109.2,
+   "Bana hep ilham veren şey, keşfetmek ve bunu tüm insanlığa fayda sağlayacak şekilde yapmaktı."
+  ]
+ ],
+ "batch": "2026-12-31",
+ "handle": "@KanalAdı"
+}
