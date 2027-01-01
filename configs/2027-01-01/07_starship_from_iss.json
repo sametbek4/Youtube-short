@@ -1,0 +1,45 @@
+{
+ "id": "07_starship_from_iss",
+ "src": "src/g_starship.mp4",
+ "cuts": [
+  [
+   16,
+   30
+  ],
+  [
+   60,
+   76
+  ],
+  [
+   100,
+   114
+  ]
+ ],
+ "hook": "UZAY İSTASYONUNDAN\nSTARSHIP",
+ "credit": "ISS dış kamerası · NASA · 19 Kasım 2024 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "drop_at": 14.0,
+  "seed": 177
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "19 Kasım 2024: Starship'in 6. test uçuşu, Uzay İstasyonu'ndan görülüyor"
+  ],
+  [
+   14.0,
+   29.8,
+   "İstasyonun kameraları yaklaşık 400 km (250 mil) yükseklikte"
+  ],
+  [
+   30.0,
+   43.7,
+   "NASA, Artemis III için Starship'i Ay iniş aracı olarak geliştiriyor"
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

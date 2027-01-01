@@ -1,0 +1,39 @@
+{
+ "id": "02_mental_cheerleading",
+ "src": "src/g_kochB.mp4",
+ "transcript": "src/g_kochB.json",
+ "start": 5.1,
+ "end": 47.3,
+ "hook": "ZİHNİNİ BÖYLE\nGÜÇLENDİR",
+ "credit": "Christina Koch · NASA · 12 Şubat 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 20.0,
+  "vol": 0.18,
+  "seed": 172
+ },
+ "tr": [
+  [
+   5.2,
+   14.8,
+   "Benim için her şey, kendine yaptığın zihinsel tezahürattı: kafanda yapıcı bir şeyi tekrara al."
+  ],
+  [
+   14.8,
+   23.5,
+   "Seni aşağı çeken şeyi tekrar tekrar düşünme; zihnine seni yukarı taşıyacak bir şey koy."
+  ],
+  [
+   23.5,
+   32.7,
+   "Ben hep sahip olmadıklarıma değil, sahip olduklarıma odaklandım; bir gün geri isteyeceğim anlara."
+  ],
+  [
+   32.7,
+   47.1,
+   "Böyle bakınca evi özlemeyi bırakıp güne hazır oluyorsun; bu özel şeye en iyi hâlinle karşılık veriyorsun."
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

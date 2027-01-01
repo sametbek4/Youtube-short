@@ -1,0 +1,46 @@
+{
+ "id": "08_rotating_detonation",
+ "src": "src/g_rdre.mp4",
+ "cuts": [
+  [
+   1,
+   19
+  ],
+  [
+   236,
+   260
+  ]
+ ],
+ "hook": "GELECEĞİN\nROKET MOTORU",
+ "credit": "NASA Marshall · 2023 · Kamu malı",
+ "orig_vol": 0.5,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.0,
+  "seed": 178
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "NASA'nın 3D yazıcıyla üretilmiş 'Dönen Patlamalı Roket Motoru' ateşleniyor"
+  ],
+  [
+   10.0,
+   19.8,
+   "Yakıt, halka şeklindeki kanalda dönen patlama dalgalarıyla yanıyor"
+  ],
+  [
+   20.0,
+   30.8,
+   "Rekor test: 251 saniye, 5.800 pound'dan (~2,6 ton-kuvvet) fazla itki"
+  ],
+  [
+   31.0,
+   41.8,
+   "Hedef: Ay'a iniş aracı ya da Mars'a giden uzay aracı"
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

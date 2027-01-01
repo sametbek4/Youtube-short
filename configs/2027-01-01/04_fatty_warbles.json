@@ -1,0 +1,50 @@
+{
+ "id": "04_fatty_warbles",
+ "src": "src/g_mabel.mp4",
+ "cuts": [
+  [
+   12,
+   20
+  ],
+  [
+   183,
+   186
+  ],
+  [
+   193,
+   226
+  ]
+ ],
+ "hook": "FATTY ARBUCKLE\nŞARKI SÖYLÜYOR!",
+ "credit": "Mabel and Fatty Viewing the World's Fair · Keystone · 1915 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 22.0,
+  "seed": 174
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "1915: Mabel Normand ve Roscoe 'Fatty' Arbuckle San Francisco fuarında"
+  ],
+  [
+   8.0,
+   21.8,
+   "Arbuckle, ünlü konser sanatçısı Madame Schumann-Heink ile tanışıyor..."
+  ],
+  [
+   22.0,
+   32.8,
+   "...ve ona şarkı söylüyor!"
+  ],
+  [
+   33.0,
+   43.7,
+   "Sanatçı gülmekten kendini alamıyor"
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

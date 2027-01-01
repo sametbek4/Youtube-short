@@ -1,0 +1,46 @@
+{
+ "id": "06_artemis2_splashdown",
+ "src": "src/g_a2splash.mp4",
+ "cuts": [
+  [
+   2,
+   12
+  ],
+  [
+   126,
+   160
+  ]
+ ],
+ "hook": "AY'DAN DÖNÜŞ:\nOKYANUSA İNİŞ",
+ "credit": "Artemis II · NASA/Jamie Peer · 10 Nisan 2026 · Kamu malı",
+ "orig_vol": 0.3,
+ "music": {
+  "style": "epic",
+  "drop_at": 13.5,
+  "seed": 176
+ },
+ "tr": [
+  [
+   0.2,
+   9.8,
+   "10 Nisan 2026: Orion kapsülü paraşütlerle alçalıyor"
+  ],
+  [
+   10.0,
+   21.8,
+   "Pasifik Okyanusu'na iniş! (San Diego açıkları)"
+  ],
+  [
+   22.0,
+   32.8,
+   "İçinde Ay'ın çevresinden dönen 4 astronot: Wiseman, Glover, Koch ve Hansen"
+  ],
+  [
+   33.0,
+   43.7,
+   "1972'den bu yana Ay'a giden ilk insanlar evde"
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

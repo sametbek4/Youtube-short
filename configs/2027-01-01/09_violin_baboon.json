@@ -1,0 +1,50 @@
+{
+ "id": "09_violin_baboon",
+ "src": "src/g_baboon.mp4",
+ "cuts": [
+  [
+   14,
+   22
+  ],
+  [
+   36,
+   62
+  ],
+  [
+   66,
+   76
+  ]
+ ],
+ "hook": "KEMAN ÇALAN\nBABUN!",
+ "credit": "Vod-a-Vil Movies · Commonwealth Pictures · 1919 civarı · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 8.0,
+  "seed": 179
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "1919 civarı: keman 'çalan' bir babun"
+  ],
+  [
+   8.0,
+   21.8,
+   "Takla atıyor, top üstünde dengede duruyor..."
+  ],
+  [
+   22.0,
+   33.8,
+   "Köpekle ip atlıyor, bisiklete biniyor!"
+  ],
+  [
+   34.0,
+   43.7,
+   "Sonra sahneye huysuz bir eşek çıkıyor..."
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "03_dog_factory",
+ "src": "src/g_dogfac.mp4",
+ "cuts": [
+  [
+   15,
+   38
+  ],
+  [
+   120,
+   141
+  ]
+ ],
+ "hook": "KÖPEK\nFABRİKASI!",
+ "credit": "Dog Factory · Edison · 1904 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 23.0,
+  "seed": 173
+ },
+ "tr": [
+  [
+   0.2,
+   11.8,
+   "1904: 'Patentli Köpek Dönüştürücü' makinesi"
+  ],
+  [
+   12.0,
+   22.8,
+   "Bir serseri köpeklerini getirip satıyor..."
+  ],
+  [
+   23.0,
+   33.8,
+   "Müşteri köpek istiyor: sosis makineye giriyor..."
+  ],
+  [
+   34.0,
+   43.7,
+   "...ve öbür taraftan canlı köpek çıkıyor! (123 yıllık kamera hilesi)"
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

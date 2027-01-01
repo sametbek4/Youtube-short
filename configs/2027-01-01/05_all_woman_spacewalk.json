@@ -1,0 +1,51 @@
+{
+ "id": "05_all_woman_spacewalk",
+ "src": "src/g_women.mp4",
+ "cuts": [
+  [
+   0,
+   19
+  ],
+  [
+   92,
+   116
+  ]
+ ],
+ "hook": "İLK KADIN\nUZAY YÜRÜYÜŞÜ",
+ "credit": "NASA · 18 Ekim 2019 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "epic",
+  "drop_at": 19.0,
+  "seed": 175
+ },
+ "tr": [
+  [
+   0.2,
+   7.8,
+   "18 Ekim 2019, Uluslararası Uzay İstasyonu"
+  ],
+  [
+   8.0,
+   18.8,
+   "Jessica Meir ve Christina Koch tarihteki ilk tümü kadın uzay yürüyüşünü yaptı"
+  ],
+  [
+   19.0,
+   25.8,
+   "Görev: arızalı bir batarya şarj/deşarj ünitesini değiştirmek"
+  ],
+  [
+   26.0,
+   33.8,
+   "Koch'un 4., Meir'in ilk uzay yürüyüşüydü"
+  ],
+  [
+   34.0,
+   42.7,
+   "Koch: \"Bu, hayal etmeye cesaret eden ve çalışan herkesin keşfini simgeliyor.\""
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}

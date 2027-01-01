@@ -1,0 +1,39 @@
+{
+ "id": "01_do_what_scares_you",
+ "src": "src/g_kochA.mp4",
+ "transcript": "src/g_kochA.json",
+ "start": 17.9,
+ "end": 58.9,
+ "hook": "KORKTUĞUN\nŞEYİ YAP",
+ "credit": "Christina Koch · NASA · 12 Şubat 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 12.0,
+  "vol": 0.18,
+  "seed": 171
+ },
+ "tr": [
+  [
+   18.0,
+   26.6,
+   "Hayali olan herkese mesajım: tutkunun peşinden git, kendine dürüst ol, sevdiğini yap, hayal ettiğin hayatı yaşa."
+  ],
+  [
+   26.7,
+   38.1,
+   "Bir de şunu eklerim: seni korkutan şeyi yap. Seni çeken ama yapabileceğinden emin olmadığın şeyleri..."
+  ],
+  [
+   38.4,
+   46.8,
+   "O şeyin peşinden git. Dünyayı en çok böyle etkiler, en büyük tatmini böyle yaşarsın."
+  ],
+  [
+   47.1,
+   58.7,
+   "Çevrendekileri de destekle. Birbirimizi önemsediğimizde, her zorluğun üstesinden birlikte geliriz."
+  ]
+ ],
+ "batch": "2027-01-01",
+ "handle": "@KanalAdı"
+}
