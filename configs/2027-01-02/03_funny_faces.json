@@ -1,0 +1,46 @@
+{
+ "id": "03_funny_faces",
+ "src": "src/h_faces.mp4",
+ "cuts": [
+  [
+   44,
+   74
+  ],
+  [
+   124,
+   138
+  ]
+ ],
+ "hook": "İLK ANİMASYONLARDAN\nBİRİ (1906)",
+ "credit": "Humorous Phases of Funny Faces · Vitagraph · 1906 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.0,
+  "seed": 183
+ },
+ "tr": [
+  [
+   0.2,
+   10.8,
+   "1906: tebeşirle çizilmiş iki yüz..."
+  ],
+  [
+   11.0,
+   19.8,
+   "...canlanıp gülümsüyor!"
+  ],
+  [
+   20.0,
+   29.8,
+   "Adam puro dumanını kadının yüzüne üflüyor!"
+  ],
+  [
+   30.0,
+   43.7,
+   "Palyaço ve köpeği: animasyonun ilk örneklerinden biri (121 yıllık!)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

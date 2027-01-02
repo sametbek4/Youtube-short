@@ -1,0 +1,46 @@
+{
+ "id": "10_mountain_train",
+ "src": "src/h_tamal.mp4",
+ "cuts": [
+  [
+   13,
+   46
+  ],
+  [
+   55,
+   62.2
+  ]
+ ],
+ "hook": "1898'DE\nDAĞ TRENİ",
+ "credit": "Mount Tamalpais R.R. No. 1 · Edison · 1898 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 10.0,
+  "seed": 190
+ },
+ "tr": [
+  [
+   0.2,
+   12.8,
+   "1898, Kaliforniya: Tamalpais Dağı demiryolu"
+  ],
+  [
+   13.0,
+   22.8,
+   "Buharlı lokomotif vagonları dağın zirvesine itiyor"
+  ],
+  [
+   23.0,
+   32.8,
+   "Zirve istasyonuna varış"
+  ],
+  [
+   33.0,
+   39.9,
+   "(129 yıllık görüntü)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

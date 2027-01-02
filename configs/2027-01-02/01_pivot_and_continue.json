@@ -1,0 +1,39 @@
+{
+ "id": "01_pivot_and_continue",
+ "src": "src/h_suniUSNA.mp4",
+ "transcript": "src/h_suniUSNA.json",
+ "start": 293.3,
+ "end": 331.0,
+ "hook": "BAŞINI KALDIR,\nDEVAM ET",
+ "credit": "Suni Williams · ISS · NASA · 25 Şubat 2025 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 23.0,
+  "vol": 0.18,
+  "seed": 181
+ },
+ "tr": [
+  [
+   293.4,
+   300.6,
+   "Kariyerimde şunu da öğrendim: Deniz Harp Okulu'nda derslerde biraz zorlandım, bunu da söyleyeyim."
+  ],
+  [
+   300.7,
+   306.1,
+   "Bazen yön değiştirip durumun en iyisini yapman gerekir. Kariyerim de böyle oldu."
+  ],
+  [
+   306.1,
+   316.1,
+   "Yapmak istediğim şeyler vardı, yol beni oraya götürmedi; başka bir şeye yöneldim ve bu bilmeden birçok kapı açtı."
+  ],
+  [
+   316.4,
+   330.9,
+   "Birinin 'başarısızlık' diyebileceği anlarda dayanıklı ol: başını kaldır, bir adım at, devam et. Yeni fırsatlar bulabilirsin."
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

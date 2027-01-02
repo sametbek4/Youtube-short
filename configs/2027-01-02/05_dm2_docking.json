@@ -1,0 +1,46 @@
+{
+ "id": "05_dm2_docking",
+ "src": "src/h_dm2seg.mp4",
+ "transcript": "src/h_dm2seg.json",
+ "start": 14.5,
+ "end": 58.0,
+ "override": [
+  {
+   "start": 49.7,
+   "end": 52.6,
+   "text": "Soft capture complete."
+  }
+ ],
+ "hook": "TİCARİ KAPSÜLLE\nİLK KENETLENME",
+ "credit": "SpaceX Demo-2 · NASA · 31 Mayıs 2020 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 35.2,
+  "vol": 0.16,
+  "seed": 185
+ },
+ "tr": [
+  [
+   14.8,
+   23.0,
+   "31 Mayıs 2020: Crew Dragon istasyona yaklaşıyor. Üç metre kaldı..."
+  ],
+  [
+   23.3,
+   33.9,
+   "İki metre... Artık mürettebat müdahale etmiyor: 'eller serbest' noktası"
+  ],
+  [
+   34.0,
+   49.5,
+   "Bir metre kaldı: Dragon kendi kendine kenetleniyor"
+  ],
+  [
+   49.7,
+   57.2,
+   "Yumuşak kenetlenme tamam! Bob Behnken ve Doug Hurley istasyonda"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

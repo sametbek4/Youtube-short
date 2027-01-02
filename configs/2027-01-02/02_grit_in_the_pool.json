@@ -1,0 +1,39 @@
+{
+ "id": "02_grit_in_the_pool",
+ "src": "src/h_suniUSNA.mp4",
+ "transcript": "src/h_suniUSNA.json",
+ "start": 795.0,
+ "end": 839.0,
+ "hook": "BAŞARISIZLIKTAN\nKORKMA",
+ "credit": "Suni Williams · ISS · NASA · 25 Şubat 2025 · Kamu malı",
+ "music": {
+  "style": "epic",
+  "drop_at": 31.0,
+  "vol": 0.18,
+  "seed": 182
+ },
+ "tr": [
+  [
+   795.2,
+   804.8,
+   "Üç kardeş de yarışmacı yüzücüydük; havuzda saatlerce siyah çizgiye bakarak gidip gelirken azim kazanıyorsun."
+  ],
+  [
+   805.0,
+   811.8,
+   "Yüzücülük beni rekabetçi biri olarak da şekillendirdi."
+  ],
+  [
+   812.4,
+   825.5,
+   "Yüzme takımım gerçek bir takımdı: asla sadece kendin için değil, takımın için puan almaya giderdin."
+  ],
+  [
+   826.1,
+   838.9,
+   "Çalışkanlık, bir şeyleri denemek, başarısızlıktan korkmamak ve kararlılık: hepsi takım ruhuyla beni şekillendirdi."
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

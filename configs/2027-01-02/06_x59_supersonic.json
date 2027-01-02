@@ -1,0 +1,45 @@
+{
+ "id": "06_x59_supersonic",
+ "src": "src/h_x59.mp4",
+ "cuts": [
+  [
+   100,
+   116
+  ],
+  [
+   176,
+   190
+  ],
+  [
+   262,
+   276
+  ]
+ ],
+ "hook": "SES HIZINI\nİLK KEZ AŞTI!",
+ "credit": "X-59 · NASA Armstrong/Lori Losey · 5 Haziran 2026 · Kamu malı",
+ "orig_vol": 0.3,
+ "music": {
+  "style": "epic",
+  "drop_at": 16.0,
+  "seed": 186
+ },
+ "tr": [
+  [
+   0.2,
+   15.8,
+   "5 Haziran 2026: NASA'nın sessiz süpersonik uçağı X-59 kalkıyor"
+  ],
+  [
+   16.0,
+   29.8,
+   "Test pilotu Jim \"Clue\" Less ses hızını ilk kez aşıyor"
+  ],
+  [
+   30.0,
+   43.7,
+   "Mach 1,1 (saatte 1.147 km) ve 13.228 metre (43.400 ft) irtifa!"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

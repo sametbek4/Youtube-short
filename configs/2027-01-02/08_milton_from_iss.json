@@ -1,0 +1,45 @@
+{
+ "id": "08_milton_from_iss",
+ "src": "src/h_milton.mp4",
+ "cuts": [
+  [
+   2,
+   16
+  ],
+  [
+   120,
+   136
+  ],
+  [
+   195,
+   209
+  ]
+ ],
+ "hook": "UZAYDAN\nMİLTON KASIRGASI",
+ "credit": "ISS dış kameraları · NASA · 9 Ekim 2024 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "drop_at": 14.0,
+  "seed": 188
+ },
+ "tr": [
+  [
+   0.2,
+   13.8,
+   "9 Ekim 2024: Milton Kasırgası, Uzay İstasyonu'ndan görülüyor"
+  ],
+  [
+   14.0,
+   29.8,
+   "Meksika Körfezi'nin doğusunda, 4. kategoride güçlü bir kasırga"
+  ],
+  [
+   30.0,
+   43.7,
+   "Rüzgâr hızı: saatte 155 mil (yaklaşık 250 km)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

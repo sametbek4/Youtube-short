@@ -1,0 +1,38 @@
+{
+ "id": "09_bag_punching_dog",
+ "src": "src/h_boxdog.mp4",
+ "start": 14.0,
+ "end": 58.0,
+ "hook": "KUM TORBASINA\nVURAN KÖPEK!",
+ "credit": "Laura Comstock's Bag-Punching Dog · Edison · 1901 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 7.0,
+  "seed": 189
+ },
+ "tr": [
+  [
+   14.2,
+   24.8,
+   "1901: Laura Comstock'un ünlü köpeği sahnede"
+  ],
+  [
+   25.0,
+   35.8,
+   "Tavandan bir kum torbası sarkıyor..."
+  ],
+  [
+   36.0,
+   46.8,
+   "...ve köpek zıplayıp torbaya vuruyor!"
+  ],
+  [
+   47.0,
+   57.7,
+   "(126 yıllık bir sahne gösterisi)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

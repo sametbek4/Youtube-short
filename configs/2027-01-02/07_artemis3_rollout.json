@@ -1,0 +1,46 @@
+{
+ "id": "07_artemis3_rollout",
+ "src": "src/h_a3roll.mp4",
+ "cuts": [
+  [
+   10,
+   32
+  ],
+  [
+   76,
+   98
+  ]
+ ],
+ "hook": "ARTEMIS III ROKETİ\nRAMPAYA ÇIKTI",
+ "credit": "NASA/Sam Lott · 28 Aralık 2026 · Kamu malı",
+ "orig_vol": 0,
+ "music": {
+  "style": "ambient",
+  "drop_at": 22.0,
+  "seed": 187
+ },
+ "tr": [
+  [
+   0.2,
+   10.8,
+   "28 Aralık 2026: Artemis III'ün SLS roketi montaj binasından çıkıyor"
+  ],
+  [
+   11.0,
+   21.8,
+   "'Kısa yığın': çekirdek kademe ve katı yakıtlı iticiler, üst kademe yok"
+  ],
+  [
+   22.0,
+   32.8,
+   "Hedef: Kennedy Uzay Merkezi'ndeki 39B rampası"
+  ],
+  [
+   33.0,
+   43.7,
+   "Ekipler burada yakıt dolum testi yapacak (hızlandırılmış görüntü)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

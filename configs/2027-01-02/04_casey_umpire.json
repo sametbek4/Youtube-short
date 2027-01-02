@@ -1,0 +1,33 @@
+{
+ "id": "04_casey_umpire",
+ "src": "src/h_casey_slow.mp4",
+ "start": 0.0,
+ "end": 34.2,
+ "hook": "BEYZBOLDA\nHAKEM KAVGASI!",
+ "credit": "Casey at the Bat · Edison · 1899 · Kamu malı (LOC)",
+ "orig_vol": 0,
+ "music": {
+  "style": "hype",
+  "drop_at": 11.0,
+  "seed": 184
+ },
+ "tr": [
+  [
+   0.2,
+   10.8,
+   "1899: Casey hakemin kararını hiç beğenmiyor..."
+  ],
+  [
+   11.0,
+   21.8,
+   "...ve hakemi yere seriyor!"
+  ],
+  [
+   22.0,
+   33.9,
+   "Herkes üst üste yığılıyor (128 yıllık görüntü, 2 kat yavaşlatıldı)"
+  ]
+ ],
+ "batch": "2027-01-02",
+ "handle": "@KanalAdı"
+}

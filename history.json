@@ -1776,5 +1776,143 @@
    29.5
   ],
   "category": "inanilmaz"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "01_pivot_and_continue",
+  "src": "NASA: iss072m260561528 _NASA_Astronaut_Suni_Williams_Talks_with_the_US_Naval_Academy_Alumni_Association_250225",
+  "range": [
+   293.3,
+   331.0
+  ],
+  "category": "motivasyon"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "02_grit_in_the_pool",
+  "src": "NASA: iss072m260561528 _NASA_Astronaut_Suni_Williams_Talks_with_the_US_Naval_Academy_Alumni_Association_250225",
+  "range": [
+   795.0,
+   839.0
+  ],
+  "category": "motivasyon"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "03_funny_faces",
+  "src": "LOC: Humorous phases of funny faces (1906) 00694006",
+  "range": [
+   [
+    44,
+    74
+   ],
+   [
+    124,
+    138
+   ]
+  ],
+  "category": "komik"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "04_casey_umpire",
+  "src": "LOC: Casey at the bat (1899) 2020600004",
+  "range": [
+   13.2,
+   30.3
+  ],
+  "category": "komik"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "05_dm2_docking",
+  "src": "NASA: jsc2020m000166_DM-2_Docking_200531",
+  "range": [
+   334.5,
+   378.0
+  ],
+  "category": "onemli"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "06_x59_supersonic",
+  "src": "NASA: AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT",
+  "range": [
+   [
+    100,
+    116
+   ],
+   [
+    176,
+    190
+   ],
+   [
+    262,
+    276
+   ]
+  ],
+  "category": "onemli"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "07_artemis3_rollout",
+  "src": "NASA: SLS_KSC_12282026_Artemis III Short Stack Rollout to Pad 39b",
+  "range": [
+   [
+    10,
+    32
+   ],
+   [
+    76,
+    98
+   ]
+  ],
+  "category": "uzay"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "08_milton_from_iss",
+  "src": "NASA: jsc2024m000174_Cameras_On_The_International_Space_Station_Capture_New_Views_Of_Hurricane_Milton-241009",
+  "range": [
+   [
+    2,
+    16
+   ],
+   [
+    120,
+    136
+   ],
+   [
+    195,
+    209
+   ]
+  ],
+  "category": "uzay"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "09_bag_punching_dog",
+  "src": "LOC: Laura Comstock's bag-punching dog (1901) 96519192",
+  "range": [
+   14.0,
+   58.0
+  ],
+  "category": "inanilmaz"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "10_mountain_train",
+  "src": "LOC: Mount Tamalpais R.R. No. 1 (1898) 00694422",
+  "range": [
+   [
+    13,
+    46
+   ],
+   [
+    55,
+    62.2
+   ]
+  ],
+  "category": "inanilmaz"
  }
 ]
